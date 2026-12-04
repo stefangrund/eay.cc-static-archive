@@ -67,6 +67,12 @@ const options = [
     type: 'boolean',
     description: 'Save images scraped from post body content',
     default: true
+  },
+  {
+    name: 'allow-mass-delete',
+    type: 'boolean',
+    description: 'Remove existing posts even if many are missing from the export',
+    default: false
   }
 ]
 

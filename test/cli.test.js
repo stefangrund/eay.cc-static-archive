@@ -39,3 +39,19 @@ test('CLI exports the fixture using explicit options and legacy aliases', async 
   ])
   assert.match(validation, /Validated 7 Markdown files with 7 unique post IDs/)
 })
+
+test('CLI exits with a failure code when the export cannot be read', async (t) => {
+  const output = await fs.mkdtemp(path.join(os.tmpdir(), 'eay-cli-test-'))
+  t.after(() => fs.rm(output, { recursive: true, force: true }))
+
+  await assert.rejects(run(process.execPath, [
+    path.resolve('scripts/wordpress-export-to-markdown/index.js'),
+    '--wizard=false',
+    '--input', path.join(output, 'missing.xml'),
+    '--output', output
+  ], { cwd: process.cwd() }), (error) => {
+    assert.equal(error.code, 1)
+    assert.match(error.stdout, /Something went wrong/)
+    return true
+  })
+})

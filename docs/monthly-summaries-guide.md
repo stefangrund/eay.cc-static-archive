@@ -58,6 +58,13 @@ Each yearly `_summary.json` contains:
 - Archive years 2022-2025: Anthropic Claude Sonnet 4.5, generated in February 2026.
 - January and February 2026: OpenAI GPT-5.3, generated in February 2026.
 - March through June 2026: OpenAI GPT-5.5, generated in July 2026, as confirmed by the author.
+- July and August 2026: OpenAI GPT-5.6-sol, generated in September 2026.
+- September through November 2026: OpenAI GPT-6.2-sol, generated in December 2026.
+- Regenerated in December 2026 by Anthropic Claude Fable 5.2 to fix length ranges and
+  links pointing to posts of a neighboring month: 2009-04, 2010-08, 2010-10, 2010-11,
+  2011-10, 2013-05, 2014-08, 2016-02, 2017-08, 2019-12, 2021-06, 2021-09, 2022-11,
+  2023-07, 2024-01, 2024-04, 2025-01, 2025-02, 2025-06, 2025-09, 2025-10, and 2026-02.
+  These months override the year-level assignments above.
 - Future months: record the actual model version and generation month/year for each new text.
 
 All 232 existing months in 20 yearly source files were migrated to month-level
@@ -203,7 +210,7 @@ Do **not** link:
 Before finalizing a `_summary.json` file:
 
 - Verify every `href` points to a real existing post URL.
-- Match against the `url` field in the Markdown front matter of `posts/YYYY/*.md`.
+- Match against the `permalink` field in the Markdown front matter of `posts/YYYY/*.md`.
 - If no matching post exists, remove or correct the link.
 - Do not guess slugs.
 - Ensure link target year matches the summary year (no cross-year links).

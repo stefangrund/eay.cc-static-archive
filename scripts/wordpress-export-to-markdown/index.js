@@ -23,4 +23,5 @@ import { writeFilesPromise } from './_writer.js';
   // sad goodbye
   console.log('\nSomething went wrong, execution halted early.');
   console.error(ex);
+  process.exitCode = 1;
 });

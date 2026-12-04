@@ -13,7 +13,7 @@
     "summaries": "node ./scripts/combine-yearly-summaries.js && node ./scripts/export-yearly-summaries.js"
   },
   "author": "Stefan Grund (https://stefangrund.eu/)",
-  "license": "CC BY-NC-ND 4.0",
+  "license": "CC-BY-NC-ND-4.0",
   "engines": {
     "node": ">= 24.12.0"
   },

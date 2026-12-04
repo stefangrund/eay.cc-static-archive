@@ -36,11 +36,8 @@ const domainCounts = new Map();
 
 for (const file of files) {
   const markdown = fs.readFileSync(file, "utf8");
-  const { frontmatter, body } = splitFrontmatter(markdown);
-  const urls = [
-    ...extractLinkedListUrls(frontmatter),
-    ...extractBodyLinks(body),
-  ];
+  // Link posts repeat their external_url as the first body link, so the body is enough.
+  const urls = extractBodyLinks(getBody(markdown));
   const postDomains = new Set();
 
   for (const url of urls) {
@@ -86,33 +83,9 @@ topDomains.forEach(([domain, count], index) => {
 console.log("");
 console.log("Report completed.");
 
-function splitFrontmatter(markdown) {
-  if (!markdown.startsWith("---")) {
-    return { frontmatter: "", body: markdown };
-  }
-
-  const match = markdown.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
-
-  if (!match) {
-    return { frontmatter: "", body: markdown };
-  }
-
-  return {
-    frontmatter: match[1],
-    body: markdown.slice(match[0].length),
-  };
-}
-
-function extractLinkedListUrls(frontmatter) {
-  const urls = [];
-  const pattern =
-    /^\s*-\s*linked_list_url:\s*(?:"([^"]+)"|'([^']+)'|([^#\r\n]+))/gm;
-
-  for (const match of frontmatter.matchAll(pattern)) {
-    urls.push((match[1] ?? match[2] ?? match[3]).trim());
-  }
-
-  return urls;
+function getBody(markdown) {
+  const match = markdown.match(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/);
+  return match ? markdown.slice(match[0].length) : markdown;
 }
 
 function extractBodyLinks(body) {

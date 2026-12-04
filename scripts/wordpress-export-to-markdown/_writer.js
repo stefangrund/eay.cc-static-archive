@@ -5,46 +5,63 @@ import path from 'path';
 import YAML from 'yaml';
 import * as shared from './_shared.js';
 
+// More removed posts than this in one run usually means a partial export.
+export const MAX_REMOVED_POSTS = 20
+
 export async function writeFilesPromise (posts, config) {
+  await assertNoMassDeletionPromise(posts, config)
   await writeMarkdownFilesPromise(posts, config)
   await cleanupDeletedPostsPromise(posts, config)
   await writeImageFilesPromise(posts, config)
 }
 
-async function cleanupDeletedPostsPromise (posts, config) {
-  console.log('\nChecking for deleted posts...')
-  
-  const expectedPaths = new Map(posts.map(post => [
-    post.frontmatter.id,
-    path.resolve(getPostPath(post, config))
-  ]))
-  
-  // Find all existing markdown files
-  const existingFiles = await findMarkdownFiles(config.output)
-  
-  // Check each file and collect ones to delete
-  const filesToDelete = []
-  for (const filePath of existingFiles) {
+// Runs before anything is written, so an aborted run leaves the archive untouched.
+async function assertNoMassDeletionPromise (posts, config) {
+  if (config.allowMassDelete) return
+
+  const exportedIds = new Set(posts.map(post => post.frontmatter.id))
+  // Renamed posts keep their ID, so only IDs that left the export count here.
+  const removedIds = new Set((await findExistingPosts(config.output))
+    .map(file => file.id)
+    .filter(id => !exportedIds.has(id)))
+
+  if (removedIds.size > MAX_REMOVED_POSTS) {
+    throw new Error(
+      `${removedIds.size} existing posts are missing from the export (limit: ${MAX_REMOVED_POSTS}). ` +
+      'This usually means a partial export, so nothing was written or deleted. ' +
+      'Pass --allow-mass-delete=true to remove them on purpose.'
+    )
+  }
+}
+
+async function findExistingPosts (dir) {
+  const posts = []
+  for (const filePath of await findMarkdownFiles(dir)) {
     try {
       const content = await fs.promises.readFile(filePath, 'utf8')
       const frontmatterMatch = content.match(/^---\n([\s\S]*?)\n---/)
-      
-      if (frontmatterMatch) {
-        const postId = getFrontmatterId(frontmatterMatch[1])
-
-        if (postId) {
-          const expectedPath = expectedPaths.get(postId)
-          if (!expectedPath || path.resolve(filePath) !== expectedPath) {
-            filesToDelete.push({ path: filePath, id: postId })
-          }
-        }
-      }
+      const id = frontmatterMatch && getFrontmatterId(frontmatterMatch[1])
+      if (id) posts.push({ path: filePath, id })
     } catch (ex) {
       // Skip files that can't be read
       console.log(chalk.yellow('[SKIP]') + ' Could not read ' + filePath)
     }
   }
-  
+  return posts
+}
+
+async function cleanupDeletedPostsPromise (posts, config) {
+  console.log('\nChecking for deleted posts...')
+
+  const expectedPaths = new Map(posts.map(post => [
+    post.frontmatter.id,
+    path.resolve(getPostPath(post, config))
+  ]))
+
+  // Collect files whose post left the export or moved to another path
+  const filesToDelete = (await findExistingPosts(config.output))
+    .filter(file => path.resolve(file.path) !== expectedPaths.get(file.id))
+
   // Delete the files
   if (filesToDelete.length > 0) {
     console.log(chalk.yellow(`Found ${filesToDelete.length} deleted post(s) to remove:`))
@@ -116,20 +133,26 @@ async function writeFile (destinationPath, data) {
 }
 
 async function writeMarkdownFilesPromise (posts, config) {
-  // package up posts into payloads
-  const payloads = posts.map((post, index) => ({
-    item: post,
-    name: post.meta.slug,
-    destinationPath: getPostPath(post, config),
-    delay: index * 25
-  }))
-
   console.log('\nSaving posts...')
-  await processPayloadsPromise(payloads, loadMarkdownFilePromise, config)
-}
 
-async function loadMarkdownFilePromise (post) {
-  return serializeMarkdownFile(post)
+  // Local writes need no throttling, unlike the image downloads below.
+  const failures = []
+  for (const post of posts) {
+    try {
+      await writeFile(getPostPath(post, config), serializeMarkdownFile(post))
+      console.log(chalk.green('[OK]') + ' ' + post.meta.slug)
+    } catch (ex) {
+      console.log(chalk.red('[FAILED]') + ' ' + post.meta.slug + ' ' + chalk.red('(' + ex.toString() + ')'))
+      failures.push(ex)
+    }
+  }
+
+  if (failures.length === 0) {
+    console.log('Done, got them all!')
+  } else {
+    console.log('Done, but with ' + chalk.red(failures.length + ' failed') + '.')
+    throw new AggregateError(failures, `${failures.length} file operation(s) failed`)
+  }
 }
 
 export function serializeMarkdownFile (post) {

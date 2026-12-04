@@ -2,7 +2,7 @@
 
 This is a static archive of [eay.cc](https://eay.cc/), the weblog of [Stefan Grund](https://stefangrund.eu/).
 
-It consists of every blog post published between 2007-02-02 and 2026-08-31. The posts are saved as Markdown files with static site generator compatible front matters. These contain all meta data about each post (e.g. original URL, datetime, tags, geolocation, and so on).
+It consists of every blog post published between 2007-02-02 and 2026-11-30. The posts are saved as Markdown files with static site generator compatible front matters. These contain all meta data about each post (e.g. original URL, datetime, tags, geolocation, and so on).
 
 #### Example post:
 
@@ -52,6 +52,12 @@ I hope you are well! In order to update the static copy of your blog, you'll nee
 
 ```
 npm run build
+```
+
+Posts that are no longer part of the export get removed. If more than 20 would disappear at once, e.g. because of a partial export, the build stops before touching anything. Pass `--allow-mass-delete=true` to remove them on purpose:
+
+```
+npm run build -- --allow-mass-delete=true
 ```
 
 Run the fixture tests and validate the complete generated archive with:

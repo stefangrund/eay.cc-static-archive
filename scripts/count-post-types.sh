@@ -71,7 +71,6 @@ awk -v since_date="2012-05-01" '
 
   function normalize_format(format) {
     if (format == "" || format == "post") return "standard"
-    if (format == "statusmitteilung") return "status"
     return format
   }
 

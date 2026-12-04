@@ -33,11 +33,16 @@ function getItemsOfType (data, type) {
 
 function collectPosts (data, config) {
   const posts = getItemsOfType(data, 'post')
-    .filter(post => post.status[0] !== 'trash' && post.status[0] !== 'draft')
+    .filter(isPublicPost)
     .map(post => createPost(post, config))
 
   console.log(posts.length + ' posts found.')
   return posts
+}
+
+// The archive is public, so only published posts without a password are exported.
+function isPublicPost (post) {
+  return post.status?.[0] === 'publish' && !String(post.post_password?.[0] || '').trim()
 }
 
 function createPost (post, config) {
@@ -144,7 +149,10 @@ function getPostAuthor (post) {
 
 function getPostFormat (post) {
   const format = (post.category || []).find(item => item.$?.domain === 'post_format')
-  return format == null ? 'standard' : format.$.nicename.replace('post-format-', '')
+  if (format == null) return 'standard'
+  const name = format.$.nicename.replace('post-format-', '')
+  // One legacy term carries the localized slug instead of the canonical one.
+  return name === 'statusmitteilung' ? 'status' : name
 }
 
 function getTerms (post, domain) {

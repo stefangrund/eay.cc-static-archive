@@ -5,7 +5,9 @@ import path from 'node:path'
 import test from 'node:test'
 import YAML from 'yaml'
 import { parseFilePromise } from '../scripts/wordpress-export-to-markdown/_parser.js'
+import { getPostContent } from '../scripts/wordpress-export-to-markdown/_translator.js'
 import {
+  MAX_REMOVED_POSTS,
   getPostPath,
   serializeMarkdownFile,
   writeFilesPromise
@@ -86,8 +88,11 @@ test('serializes quotes, multiline text, and control characters as valid YAML st
 test('normalizes authors, formats, link destinations, and GMT fallback', () => {
   assert.equal(posts.length, 7)
   assert.deepEqual(posts.map(post => post.frontmatter.format), [
-    'standard', 'link', 'status', 'aside', 'image', 'quote', 'statusmitteilung'
+    'standard', 'link', 'status', 'aside', 'image', 'quote', 'status'
   ])
+  // Private and password-protected fixtures must not reach the public archive.
+  assert.equal(findPost('0009'), undefined)
+  assert.equal(findPost('0010'), undefined)
   assert.equal(findPost('0002').frontmatter.author, 'Stefan Grund')
   assert.equal(findPost('0006').frontmatter.author, 'Limpi')
   assert.equal(findPost('0007').frontmatter.author, 'MoD')
@@ -132,6 +137,18 @@ test('produces portable Markdown for tables, footnotes, code, URLs, and media', 
   assert.doesNotMatch(body, /<script\b|<iframe\b|\]\(javascript:/i)
 })
 
+test('keeps backslashes in code while removing false escapes in prose', () => {
+  const body = getPostContent({
+    encoded: [
+      '<p><a href="https://eay.cc/a">Link</a>-suffix and <code>a\\-b</code> with <code>x\\=y</code>.</p>' +
+      '<pre><code>sed s/a\\-b/c/\n\ngrep \\#x</code></pre>'
+    ]
+  }, { permalink: 'https://eay.cc/2025/code-fixture/', format: 'standard' })
+
+  assert.match(body, /\[Link\]\(https:\/\/eay\.cc\/a\)-suffix and `a\\-b` with `x\\=y`\./)
+  assert.match(body, /```\nsed s\/a\\-b\/c\/\n\ngrep \\#x\n```/)
+})
+
 test('writes new local-date paths before removing stale paths for the same ID', async () => {
   const output = await fs.mkdtemp(path.join(os.tmpdir(), 'eay-export-test-'))
   const config = {
@@ -152,6 +169,37 @@ test('writes new local-date paths before removing stale paths for the same ID', 
     const expected = await fs.readFile(expectedPath, 'utf8')
     assert.equal(await fileExists(stalePath), false)
     assert.equal(YAML.parse(expected.match(/^---\n([\s\S]*?)\n---/)[1]).date, '2025-01-01')
+  } finally {
+    await fs.rm(output, { recursive: true, force: true })
+  }
+})
+
+test('refuses to remove many posts that are missing from the export', async () => {
+  const output = await fs.mkdtemp(path.join(os.tmpdir(), 'eay-export-test-'))
+  const config = {
+    ...parserConfig,
+    output,
+    yearFolders: true,
+    monthFolders: false,
+    postFolders: false,
+    prefixDate: true
+  }
+  const orphanPaths = Array.from({ length: MAX_REMOVED_POSTS + 1 }, (_, index) => {
+    return path.join(output, '2020', `2020-01-01-orphan-${index}.md`)
+  })
+  await fs.mkdir(path.dirname(orphanPaths[0]), { recursive: true })
+  await Promise.all(orphanPaths.map((orphanPath, index) => {
+    return fs.writeFile(orphanPath, `---\nid: "9${String(index).padStart(3, '0')}"\n---\n\nOrphan\n`)
+  }))
+
+  try {
+    await assert.rejects(writeFilesPromise(posts, config), /21 existing posts are missing from the export/)
+    assert.equal(await fileExists(getPostPath(findPost('0001'), config)), false)
+    assert.equal(await fileExists(orphanPaths[0]), true)
+
+    await writeFilesPromise(posts, { ...config, allowMassDelete: true })
+    assert.equal(await fileExists(getPostPath(findPost('0001'), config)), true)
+    assert.equal(await fileExists(orphanPaths[0]), false)
   } finally {
     await fs.rm(output, { recursive: true, force: true })
   }

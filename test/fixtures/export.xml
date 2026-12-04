@@ -91,5 +91,15 @@ console.log(fence);</code></pre>
       <content:encoded><![CDATA[<p>Custom body.</p>]]></content:encoded><wp:post_id>0007</wp:post_id><wp:post_date>2024-01-01 11:00:00</wp:post_date><wp:post_date_gmt>2024-01-01 10:00:00</wp:post_date_gmt><wp:post_name>custom-fixture</wp:post_name><wp:status>publish</wp:status><wp:post_type>post</wp:post_type>
       <category domain="post_format" nicename="statusmitteilung">Statusmitteilung</category>
     </item>
+
+    <item>
+      <title>Private fixture</title><link>https://eay.cc/2024/private-fixture/</link><pubDate>Mon, 01 Jan 2024 10:00:00 +0000</pubDate><dc:creator>eay</dc:creator>
+      <content:encoded><![CDATA[<p>Private body.</p>]]></content:encoded><wp:post_id>0009</wp:post_id><wp:post_date>2024-01-01 11:00:00</wp:post_date><wp:post_date_gmt>2024-01-01 10:00:00</wp:post_date_gmt><wp:post_name>private-fixture</wp:post_name><wp:status>private</wp:status><wp:post_type>post</wp:post_type>
+    </item>
+
+    <item>
+      <title>Password fixture</title><link>https://eay.cc/2024/password-fixture/</link><pubDate>Mon, 01 Jan 2024 10:00:00 +0000</pubDate><dc:creator>eay</dc:creator>
+      <content:encoded><![CDATA[<p>Protected body.</p>]]></content:encoded><wp:post_id>0010</wp:post_id><wp:post_date>2024-01-01 11:00:00</wp:post_date><wp:post_date_gmt>2024-01-01 10:00:00</wp:post_date_gmt><wp:post_name>password-fixture</wp:post_name><wp:status>publish</wp:status><wp:post_password>secret</wp:post_password><wp:post_type>post</wp:post_type>
+    </item>
   </channel>
 </rss>

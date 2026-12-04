@@ -360,10 +360,29 @@ function escapeLiteralMarkdown (value) {
 }
 
 function removeFalseLineStartEscapes (markdown) {
-  return markdown.split('\n').map(line => {
+  return mapLinesOutsideFences(markdown, line => {
+    const codeSpans = Array.from(
+      line.matchAll(/(?<!`)(`+)(?!`).*?(?<!`)\1(?!`)/g),
+      match => [match.index, match.index + match[0].length]
+    )
     return line.replace(/\\([#>\-=])/g, (match, character, offset) => {
+      // Backslashes inside code are literal source text, not Markdown escapes.
+      if (codeSpans.some(([start, end]) => offset >= start && offset < end)) return match
       return isMarkdownContentStart(line.slice(0, offset)) ? match : character
     })
+  })
+}
+
+function mapLinesOutsideFences (markdown, transform) {
+  let fence
+  return markdown.split('\n').map(line => {
+    const fenceMatch = line.match(/^(`{3,}|~{3,})/)
+    if (fenceMatch) {
+      if (!fence) fence = fenceMatch[1][0]
+      else if (fence === fenceMatch[1][0]) fence = undefined
+      return line
+    }
+    return fence ? line : transform(line)
   }).join('\n')
 }
 
@@ -373,15 +392,7 @@ function isMarkdownContentStart (prefix) {
 }
 
 function normalizeMarkdownWhitespace (markdown) {
-  let fence
-  return markdown.split('\n').map(line => {
-    const fenceMatch = line.match(/^(`{3,}|~{3,})/)
-    if (fenceMatch) {
-      if (!fence) fence = fenceMatch[1][0]
-      else if (fence === fenceMatch[1][0]) fence = undefined
-      return line
-    }
-    if (fence) return line
+  return mapLinesOutsideFences(markdown, line => {
     if (/^[\t ]+$/.test(line)) return ''
 
     const trailing = line.match(/[\t ]+$/)?.[0]
@@ -389,5 +400,5 @@ function normalizeMarkdownWhitespace (markdown) {
     const content = line.slice(0, -trailing.length)
     if (trailing.length < 2 || /^\s*>\s*$/.test(content)) return content
     return `${content}\\`
-  }).join('\n')
+  })
 }
