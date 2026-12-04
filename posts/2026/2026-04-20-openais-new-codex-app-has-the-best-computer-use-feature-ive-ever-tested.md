@@ -12,6 +12,7 @@ categories:
 tags:
   - "apps"
   - "chatgpt"
+  - "computer use"
   - "künstliche intelligenz"
   - "mac"
   - "openai"

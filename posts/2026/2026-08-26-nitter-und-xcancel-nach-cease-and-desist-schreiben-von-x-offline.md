@@ -38,3 +38,11 @@ Nitter und zuletzt die populäre Instanz XCancel waren die letzten Möglich­kei
 Frage für einen Freund, der genügend Tokens beim ebenfalls immer schlechter und ebenso Grok-durchtränkten Cursor hat(te): Hätte dieser Freund Grok 4.6 eine Cursor-Extension namens "Ungrokify" bauen lassen, die sämtlichen Grok-Bezug aus Cursor heraus­patcht, dann sollte er die vermutlich aus eben solchen Abmahnungs­gründen nicht veröffentlichen, oder?
 
 Aber er könnte Grok doch eine detaillierte Spezifikation schreiben lassen, die jeden genau das bauen lässt. Am besten ebenfalls mit Grok, um dort ordentlich Geld damit zu verbrennen, damit Grok sich selbst frisst. Das ginge doch, oder? Oder doch lieber [einen Liedtext](https://eay.cc/2026/keine-angst/) draus machen?
+
+* * *
+
+**Update, 07.09.:** Ich hatte ja [schon die Tage bemerkt](https://eay.cc/2026/nitter-und-xcancel-nach-cease-and-desist-schreiben-von-x-offline/#comment-47391), dass meine wenigen XCancel-RSS-Abos weiterhin funktionieren und nun schreibt [zadeus auf der Nitter-Website](https://nitter.net/):
+
+> Following legal advice, the Nitter project will continue. This instance and others will be back up and running shortly.
+
+Auch [XCancel](https://xcancel.com/) ist wieder voll funktional zurück. 🎉

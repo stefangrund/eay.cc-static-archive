@@ -13,8 +13,6 @@ tags:
 short_url: "https://eay.li/i1"
 ---
 
-[Embedded content](http://www.youtube.com/v/gvCo6-KhZT4&hl=de&fs=1&)
-
- ([YouTube Direktgigantismus](http://www.youtube.com/watch?v=gvCo6-KhZT4), [via](https://twitter.com/icedsoul/status/2171025151))
+\[youtube id="gvCo6-KhZT4"\] ([via](https://twitter.com/icedsoul/status/2171025151))
 
 "Die Tasten sind mir zu klein" ist nun kein Grund mehr, sich dem iPhone zu verweigern...

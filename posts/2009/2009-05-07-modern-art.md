@@ -18,4 +18,4 @@ tags:
 short_url: "https://eay.li/qn"
 ---
 
-![](https://eay.cc/uploads/2009/ebayart.jpg) "Ebay", 2007 by [FranÃ§ois Curlet](http://www.curlet.com/). ([via](http://www.iheartpluto.de/kunst-und-design/ebay/))
+![](https://eay.cc/uploads/2009/ebayart.jpg) "Ebay", 2007 by [François Curlet](http://www.curlet.com/). ([via](http://www.iheartpluto.de/kunst-und-design/ebay/))

@@ -24,9 +24,7 @@ Auch wenn wir ständig [nur hin und her verlinken](https://eay.cc/2010/diy-or-di
 
 Und siehe da: die nächsten zwei, drei Stunden sitzt yours truly vor seinem Rechner und führt sich das Gesamtwerk des - wie ich mittlerweile auch finde - großartigen Animationskünstlers [Don Hertzfeldt](http://en.wikipedia.org/wiki/Don_Hertzfeldt) vor Augen. Genanntes .gif stammt nämlich aus seinem Oscar nominierten Animationskurzfilm [Rejected](http://www.imdb.com/title/tt0234588/) von 2000, der trotz diverser universitärer Animationsseminare irgendwie an mir vorüber ging und den ihr euch im folgenden direkt ansehen könnt und solltet:
 
-[Embedded content](http://www.youtube.com/v/MuOvqeABHvQ&hl=de_DE&fs=1&)
-
- ([YouTube Direktrejected](http://www.youtube.com/watch?v=MuOvqeABHvQ))
+\[youtube id="MuOvqeABHvQ"\]
 
 Wenn's euch jetzt geht, wie es mir ergangen ist, dann wollt ihr definitiv mehr von Hertzfeldt sehen. Und weil wir glücklicherweise in der Zukunft leben ist das auch kein allzu großes Problem, denn bei YouTube lassen sich sämtliche seiner Arbeiten mehr oder weniger problemlos finden. Etwa [über diese Playlist](http://www.youtube.com/view_play_list?p=BA6699DF778E3EC5). Und wer jetzt erst richtig angefixt ist, findet aktuelle Infos rund um Hertzfeldt und seine Arbeiten [auf dieser, seiner Webseite](http://bitterfilms.com/).
 

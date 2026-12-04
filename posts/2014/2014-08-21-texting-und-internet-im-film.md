@@ -25,4 +25,4 @@ Jason Kottke hat das Video heute [auch verlinkt](http://kottke.org/14/08/texting
 
 **Update:** Die Chinesen haben anscheinend wiederum [ein ganz anderes Verständnis](http://www.hollywoodreporter.com/news/chinese-theaters-test-system-onscreen-726204) von Texting _im_ Film:
 
-> Theaters in major Chinese cities have starting experimenting with âbullet screensâ on which audiences can send text messages commenting on the film, which are then projected directly onto the screen.
+> Theaters in major Chinese cities have starting experimenting with “bullet screens” on which audiences can send text messages commenting on the film, which are then projected directly onto the screen.

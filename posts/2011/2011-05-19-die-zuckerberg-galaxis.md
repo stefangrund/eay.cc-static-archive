@@ -19,7 +19,7 @@ tags:
 short_url: "https://eay.li/24z"
 ---
 
-> Until the 15th century, people were taught to remember vast quantities of information. Feats of memory that would today qualify you as a freak â the ability to recite entire books â were not unheard of.
+> Until the 15th century, people were taught to remember vast quantities of information. Feats of memory that would today qualify you as a freak — the ability to recite entire books — were not unheard of.
 >
 > Then along came the Mark Zuckerberg of his day, Johannes Gutenberg.
 

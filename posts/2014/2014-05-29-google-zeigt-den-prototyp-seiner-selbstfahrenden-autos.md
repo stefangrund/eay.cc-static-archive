@@ -21,7 +21,7 @@ short_url: "https://eay.li/2gd"
 
 [Link →](http://googleblog.blogspot.com/2014/05/just-press-go-designing-self-driving.html)
 
-> We´re now exploring what fully self-driving vehicles would look like by building some prototypes; they´ll be designed to operate safely and autonomously without requiring human intervention. They won´t have a steering wheel, accelerator pedal, or brake pedalâ¦ because they don´t need them. Our software and sensors do all the work.
+> We´re now exploring what fully self-driving vehicles would look like by building some prototypes; they´ll be designed to operate safely and autonomously without requiring human intervention. They won´t have a steering wheel, accelerator pedal, or brake pedal… because they don´t need them. Our software and sensors do all the work.
 
 ![](https://eay.cc/uploads/2014/googlecarprototype.jpg)
 

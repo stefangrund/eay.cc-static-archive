@@ -1,5 +1,5 @@
 ---
-title: "Review-Rundumschlag #13 Â¾"
+title: "Review-Rundumschlag #13 ¾"
 date: "2011-01-28"
 published_at: "2011-01-28T13:04:46Z"
 id: "14751"
@@ -29,7 +29,7 @@ Wie schon die beiden »Grindhouse«-Filme ist es eine Hommage an die B-Movies un
 
 Zwar gibt es (wie so oft bei Rodriguez) auch einige Längen, aber der restliche Film und vor allem die grandiose Besetzung (Danny Trejo _ist_ Machete, Steven Seagal als Drogenbaron, Robert De Niro als extremistisch-konservativer Politiker und Freizeit-Immigranten-Jäger...) lassen das recht schnell vergessen. Hoffen wir also auf ein Wiedersehen mit unserem neuen alten Lieblingsbadass!
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![4/5](https://eay.cc/uploads/pages/emdb/s_4.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=8\]
 
 **Update, 27.12.2013:** Hier das Review zum Sequel »[Machete Kills](https://eay.cc/2013/review-rundumschlag-dezember-2013/#machetekills)«.
 
@@ -39,13 +39,13 @@ Zwar gibt es (wie so oft bei Rodriguez) auch einige Längen, aber der restliche 
 
 ... was auch okay so ist. Schließlich wissen auch Phillips & Co. um das tragische Element des Films und räumen diesem genügend Platz ein. So ist »Stichtag« zwar nicht das, was die Werbung uns versprochen hat, aber dennoch ein unterhaltsames, nettes und teils nachdenklich stimmendes Road-/Buddy-Movie-Mischmasch - besetzt mit einem Duo, bei dem die Chemie einfach stimmt, und das man hoffentlich noch öfters zusammen sieht. Wenn man allerdings wissen will, wie Tragikomödie richtig geht, muss man [woanders](http://de.wikipedia.org/wiki/Ethan_und_Joel_Coen) hingucken.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![2,5/5](https://eay.cc/uploads/pages/emdb/s_2-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=5\]
 
 ### Einfach zu haben
 
 ![](https://eay.cc/uploads/2011/einfachzuhaben.jpg)Und dann war da noch »[Einfach zu haben](http://www.imdb.com/title/tt1282140/)« (»Easy A«), eine High School-Geschichte, in der ein Mädel behauptet mit irgendwelchen Typen in die Kiste zu springen, um diesen einen Gefallen zu tun (weil sie aufgrund ihrer Homosexualität gemobbt werden o.ä.). Schließlich rächt sich ihr verruchter Ruf und bla bla blub ... Verzeiht, aber die Story ist Esspapier dünn und baut auf diesem konservativen, US-amerikanischen Mythos der Jungfräulichkeit auf, der jenseits von Hollywood als total überholt gilt und eigentlich keinen Europäer mehr hinter dem Ofen hervorlockt. Die Witze sind meistens Stangenware und die wenigen guten Sachen der wirklich lustigen, weil überaus verständnisvollen Familie der Hauptfigur vorbehalten. Ansonsten bleibt da nicht viel, außer natürlich der Hauptdarstellerin selbst. Das ist nämlich eine hier glücklicherweise noch rothaarige [Emma Stone](http://en.wikipedia.org/wiki/Emma_Stone), die kratzbürstig wie eh und je, die ihr auf den Leib geschneiderte Rolle der alternativen Schönen mit Köpfchen spielt. Ansonsten ist da, wie gesagt, nicht viel.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![1/5](https://eay.cc/uploads/pages/emdb/s_1.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=2\]
 
 ### Harry Potter und die Heiligtümer des Todes – Teil 1
 
@@ -53,4 +53,4 @@ Zwar gibt es (wie so oft bei Rodriguez) auch einige Längen, aber der restliche 
 
 Doch nichtsdestotrotz sehen wir hier einige komödiantisch großartige Szenen, zum Beispiel wenn Harry & Co. in andere Körper schlüfen, und bekommen ganz beiläufig eine der besten und stilisiertesten Animationsszenen des ganzen Kinojahres zu sehen. Hinzu kommt, dass sämtliche Jungschauspieler hier ihre bisher beste Potter-Leistung abgeben - wenngleich Daniel Radcliffe weiterhin das schwächste Glied der Kette ist -, so dass mir einmal mehr nur zu sagen bleibt, dass es sich bei »Heiligtümer des Todes - Teil 1« um den neuen, besten aller Potter-Teile handelt. Man darf also auf Teil 2 respektive Teil 8 gespannt sein. Und vielleicht erfahren wir dann, warum der Tod einer popeligen Nebenfigur größer zelebriert wird als der von Dumbledore.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![3,5/5](https://eay.cc/uploads/pages/emdb/s_3-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=7\]

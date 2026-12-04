@@ -19,11 +19,11 @@ short_url: "https://eay.li/2fw"
 
 Nachdem das Wochenende für mich mit 39+ Grad Fieber begann, habe ich Samstag und Sonntag mit Schlafen und »Boardwalk Empire« verbracht. Beim Wechsel der DVDs (Staffel 2 = 12 Episoden = 6 DVDs) kam mir dann so die Idee, dass die Produktion vieler DVD-Scheiben mit allem drum und dran eigentlich doch teurer als die Produktion weniger Blu-ray-Discs sein muss:
 
-> Eigentlich schwachsinnig, dass DVD-Staffeln billiger als Blu-ray-Staffeln sind, oder? Vielfach so viele DVDs pressen, muss doch teurer seinâ¦
+> Eigentlich schwachsinnig, dass DVD-Staffeln billiger als Blu-ray-Staffeln sind, oder? Vielfach so viele DVDs pressen, muss doch teurer sein…
 >
 > — Stefan Grund (@eay) [January 5, 2014](https://twitter.com/eay/statuses/419974420602822656)
 
-> Hinzu kommt natürlich noch das âBedruckenâ von ~8 DVDs vs. ~2 Blu-rays, was auch teurer sein dürfte.
+> Hinzu kommt natürlich noch das “Bedrucken” von ~8 DVDs vs. ~2 Blu-rays, was auch teurer sein dürfte.
 >
 > — Stefan Grund (@eay) [January 5, 2014](https://twitter.com/eay/statuses/419977839904305152)
 

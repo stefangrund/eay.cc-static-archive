@@ -15,8 +15,6 @@ short_url: "https://eay.li/a2"
 
 Ein Lied über jede Zelle an jeder Stelle, die voll gut drauf ist. Ich höre beim GTA IV spielen praktisch nichts anderes mehr. Find ich so schön passend. Ja, das könnte der Sommerhit 2008 werden. Must-See-Glücksvideo nach dem Klick.
 
-[Embedded content](http://www.youtube.com/v/ZTjyRu88PRE&hl=en)
-
- ([YouTube Direktglück](http://www.youtube.com/watch?v=ZTjyRu88PRE))
+\[youtube id="ZTjyRu88PRE"\]
 
 Leute gibt's... ([via](http://www.spreeblick.com/2008/05/13/jede-zelle-meines-korpers-ist-glucklich/))

@@ -10,6 +10,7 @@ format: "link"
 categories:
   - "08/15"
 tags:
+  - "9/11"
   - "politik"
   - "usa"
 external_url: "https://dashes.com/2025/09/11/24-is-after-the-fall/"

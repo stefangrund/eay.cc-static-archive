@@ -25,7 +25,7 @@ Weil wir lange keinen [GHvC-Conent](https://eay.cc/tag/ghvc/) mehr hatten und de
 
 **Frittenbude - Graceland Raveland** ([hier](https://itunes.apple.com/de/album/raveland-frittenbude-remix/id281451448?i=281452600&uo=4&at=11lohW) kaufen [^2]):
 
-[Embedded content](http://www.youtube.com/v/6rM2w5j9ygM&hl=en&fs=1&rel=0&color1=0x3a3a3a&color2=0x999999)
+\[youtube id="6rM2w5j9ygM"\]
 
 [^1]: iTunes-Partnerlink. Support the artist, support The E.
 [^2]: iTunes-Partnerlink. Do it!

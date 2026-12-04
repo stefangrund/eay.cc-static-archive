@@ -20,7 +20,7 @@ short_url: "https://eay.li/184"
 
 ![](https://eay.cc/uploads/2011/docbrown.jpg) ![](https://eay.cc/uploads/2011/docbrown.jpg) ![](https://eay.cc/uploads/2011/docbrown.jpg) ![](https://eay.cc/uploads/2011/docbrown.jpg) ![](https://eay.cc/uploads/2011/docbrown.jpg) ![](https://eay.cc/uploads/2011/docbrown.jpg) ![](https://eay.cc/uploads/2011/docbrown.jpg) ![](https://eay.cc/uploads/2011/docbrown.jpg) ![](https://eay.cc/uploads/2011/docbrown.jpg)
 
-[**The Story of Menstruation**](https://eay.cc/2007/the-story-of-menstruation/) ist - neben [Der Fuehrer's Face](http://www.youtube.com/watch?v=H2I7rlmefA8) - das befremdlichste, was der Disney-Konzern je hervorgebracht hat: Ein "Menstruation Educationâ"-Kurzfilm, der Schätzungen zufolge 93 Millionen Mädchen im US-Schulunterricht gezeigt wurde, und der ein leicht kaputtes Frauenbild vermittelt. Großes WTF, das Disney gerne vertuscht.
+[**The Story of Menstruation**](https://eay.cc/2007/the-story-of-menstruation/) ist - neben [Der Fuehrer's Face](http://www.youtube.com/watch?v=H2I7rlmefA8) - das befremdlichste, was der Disney-Konzern je hervorgebracht hat: Ein „Menstruation Education“-Kurzfilm, der Schätzungen zufolge 93 Millionen Mädchen im US-Schulunterricht gezeigt wurde, und der ein leicht kaputtes Frauenbild vermittelt. Großes WTF, das Disney gerne vertuscht.
 
 Schon Noch gewusst? Christian Bale und Kermit der Frosch wurden [**bei der Geburt getrennt**](https://eay.cc/2008/bei-der-geburt-getrennt/).
 

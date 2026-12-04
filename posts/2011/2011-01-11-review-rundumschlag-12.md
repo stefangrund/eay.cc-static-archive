@@ -1,5 +1,5 @@
 ---
-title: "Review-Rundumschlag #12 Â½"
+title: "Review-Rundumschlag #12 ½"
 date: "2011-01-11"
 published_at: "2011-01-10T23:53:38Z"
 id: "14194"
@@ -27,7 +27,7 @@ Der erste Vorsatz ist gebrochen: Auch 2011 wieder mit gehöriger Verspätung, da
 
 Das ganze ist unglaublich sympathisch und sehr, sehr witzig. Persönlich gab es für mich zwar keine "laugh out loud"-Momente, aber doch, die Metamorphose des Gru hat mir schon sehr gut gefallen. Größter Wermutstropfen ist leider Jan Delays wirklich [unterirdische Synchronisation](https://eay.cc/uploads/audio/heygru.mp3) von Vector, aber in Anbetracht der Minions (kleine, gelbe und vor allem einfach gestrickte Helferlein unseres Superschurken) und vieler weiterer genialer Gags lässt sich über diese und andere kleine Schwächen großzügig und gerne hinwegsehen.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![3,5/5](https://eay.cc/uploads/pages/emdb/s_3-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=7\]
 
 ### Die etwas anderen Cops
 
@@ -35,7 +35,7 @@ Das ganze ist unglaublich sympathisch und sehr, sehr witzig. Persönlich gab es 
 
 Vom Stil her fühlte ich mich etwas an den Kifferfilmklassiker »[Ananas Express](https://eay.cc/2008/kiffer-in-action/)« erinnert und wie schon bei dem wurde ich köstlich unterhalten. Allerdings - und hier mache ich mich vor Hobby- wie Berufskritikern zum Affen - gefiel mir Smiths »Cop Out« ein bisschen besser (ja, ich fand den tatsächlich gut).
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![2,5/5](https://eay.cc/uploads/pages/emdb/s_2-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=5\]
 
 ### Piranha 3D
 
@@ -43,4 +43,4 @@ Vom Stil her fühlte ich mich etwas an den Kifferfilmklassiker »[Ananas Express
 
 [Alexandre Aja](http://en.wikipedia.org/wiki/Alexandre_Aja) ist es mit »Piranha 3D« glücklicherweise also wirklich gelungen den klassischen Tierhorrorfilm wiederzubeleben und - besser noch - ihn zu modernisieren und mit eigenen Akzenten anzureichern. Der Film ist nicht nur blutig, brutal und actionreich, sondern auch und vor allem überaus lustig. Und ohne zu viel zu verraten: Das Ende deutet eine Fortsetzung an und ich wäre [genau wie mein Sitznachbar](http://konjunktivleben.wordpress.com/2010/10/20/review-piranha-3d/) jederzeit sofort dabei, denn die Piranhas waren ein wahrlich großer Spaß.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![4/5](https://eay.cc/uploads/pages/emdb/s_4.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=8\]

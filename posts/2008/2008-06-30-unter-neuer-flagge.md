@@ -18,4 +18,4 @@ tags:
 short_url: "https://eay.li/d1"
 ---
 
-![](https://eay.cc/uploads/2008/spanien.gif) ¡Viva EspaÃ±a!
+![](https://eay.cc/uploads/2008/spanien.gif) ¡Viva España!

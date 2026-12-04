@@ -6,7 +6,7 @@ id: "31601"
 slug: "liebe-deine-pixel"
 permalink: "https://eay.cc/2016/liebe-deine-pixel/"
 author: "Stefan Grund"
-format: "standard"
+format: "image"
 categories:
   - "08/15"
 tags:

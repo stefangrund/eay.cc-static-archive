@@ -11,7 +11,7 @@ categories:
   - "08/15"
 tags:
   - "epilepsie"
-  - "gif"
+  - "gifs"
   - "kriminalität"
   - "netzkultur"
 external_url: "http://www.nerdcore.de/2017/03/22/epilepsie-induzierendes-troll-gif-von-gericht-zu-toedlicher-waffe-erklaert/"

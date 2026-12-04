@@ -20,11 +20,9 @@ short_url: "https://eay.li/d4"
 
 Da [man](http://riesenbuechseidioten.wordpress.com/2010/01/05/wer-hatte-das-gedacht/) mich schon [hierauf](https://eay.cc/2010/diy-or-die/) festnagelt, verlinke ich gerade doch wieder was das Zeug hält, weil ich für Enttäuschungen immer zu haben bin gutes Zeugs natürlich weiterhin verlinkt werden sollte.
 
-Und das liegt etwa dann vor, wenn man z.B. herausfindet, dass es sich beim [Futurama](https://eay.cc/tag/futurama/)-Theme gar nicht um eine eigens für die Sendung komponierte Melodie handelt, sondern man sich außerordentlich sehr von anderen Werken hat inspirieren lassen. Der französische Komponist [Pierre Henry](http://de.wikipedia.org/wiki/Pierre_Henry), der Musikwissenschaftler und Wikipedianern als "Wegbereiter der elektronischen Musik und der Musique concrÃ¨te" bekannt ist, hat nämlich bereits in den [60ern](https://eay.cc/tag/60er/) ein überaus ähnliches Lied namens "Psyché Rock" veröffentlicht. Glaubt ihr nicht? Dann hört's euch im Direktvergleich selbst an:
+Und das liegt etwa dann vor, wenn man z.B. herausfindet, dass es sich beim [Futurama](https://eay.cc/tag/futurama/)-Theme gar nicht um eine eigens für die Sendung komponierte Melodie handelt, sondern man sich außerordentlich sehr von anderen Werken hat inspirieren lassen. Der französische Komponist [Pierre Henry](http://de.wikipedia.org/wiki/Pierre_Henry), der Musikwissenschaftler und Wikipedianern als "Wegbereiter der elektronischen Musik und der Musique concrète" bekannt ist, hat nämlich bereits in den [60ern](https://eay.cc/tag/60er/) ein überaus ähnliches Lied namens "Psyché Rock" veröffentlicht. Glaubt ihr nicht? Dann hört's euch im Direktvergleich selbst an:
 
-**Pierre Henry - Psyché Rock** ([@ YouTube](http://www.youtube.com/watch?v=TKz4qVmUz84)):
-
-[Embedded content](http://www.youtube.com/v/TKz4qVmUz84&hl=de_DE&fs=1&)
+**Pierre Henry - Psyché Rock** ([@ YouTube](http://www.youtube.com/watch?v=TKz4qVmUz84)): \[youtube id="TKz4qVmUz84"\]
 
 **Futurama - Theme Song** ([@ YouTube](http://www.youtube.com/watch?v=dedo6ARRAO4)):
 

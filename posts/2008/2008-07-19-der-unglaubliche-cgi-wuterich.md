@@ -24,4 +24,4 @@ Punktabzug gibt's hingegen für's Cast: Während Edward Norton gerade noch als B
 
 Alles in allem ist der neue Hulk eine solide Comicverfilmung, die dem Stoff größtenteils gerecht wird. Von einer Fortsetzung der Fortsetzung, die jedoch eher als Neuanfang interpretiert werden sollte, würde ich mich jedenfalls ganz klar zu Kinokasse bitten lassen.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![3/5](https://eay.cc/uploads/pages/emdb/s_3.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=6\]

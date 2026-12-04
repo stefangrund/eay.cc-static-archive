@@ -19,33 +19,33 @@ short_url: "https://eay.li/rp"
 
 Aus Richtung des [Affenheimtheaters](http://blog.affenheimtheater.de/2007/05/01/filmstoeckchen-2/) habe ich ein Filmstöckchen erhalten. Und daher geht's im folgenden um Filme, die ich mag, Filme, bei denen ich geweint habe, erste Filme, letzte Filme, Filme, die ich im dunkeln geguckt habe, Filme, die ich nicht geguckt habe und Filme, bei denen ich mitgesunden habe. Nicht zu vergessen: Popcorn!
 
-**Ein Film, den Du mehr als zehnmal gesehen hastâ¦** Jeden der klassischen Star Wars-Trilogie, klar, und [Jurassic Park](http://www.imdb.com/title/tt0107290/) (meine erste VHS-Kasette mit 9, nachdem meine Eltern mir diesen Film jedes Wochenende ausleihen mussten und dann endlich kauften). [Pulp Fiction](http://www.imdb.com/title/tt0110912/) bestimmt auch.
+**Ein Film, den Du mehr als zehnmal gesehen hast…** Jeden der klassischen Star Wars-Trilogie, klar, und [Jurassic Park](http://www.imdb.com/title/tt0107290/) (meine erste VHS-Kasette mit 9, nachdem meine Eltern mir diesen Film jedes Wochenende ausleihen mussten und dann endlich kauften). [Pulp Fiction](http://www.imdb.com/title/tt0110912/) bestimmt auch.
 
-**Schauspieler/in, wegen dem/r Du eher geneigt wärst, einen Film zu sehenâ¦** Charlie Sheen und Chuck Norris, Ehrensache. Und Bill Murray - ganz großer Mann.
+**Schauspieler/in, wegen dem/r Du eher geneigt wärst, einen Film zu sehen…** Charlie Sheen und Chuck Norris, Ehrensache. Und Bill Murray - ganz großer Mann.
 
-**Schauspieler/in, wegen dem/r Du weniger geneigt wärst, einen Film zu sehenâ¦** Uschi Glas und Nicolas Cage, der zwar ganz gute Filme macht ([Lord of War](http://www.imdb.com/title/tt0399295/)!), den ich aber dennoch für einen der schlechtesten Schauspieler im erfolgreichen Filmbusiness halte.
+**Schauspieler/in, wegen dem/r Du weniger geneigt wärst, einen Film zu sehen…** Uschi Glas und Nicolas Cage, der zwar ganz gute Filme macht ([Lord of War](http://www.imdb.com/title/tt0399295/)!), den ich aber dennoch für einen der schlechtesten Schauspieler im erfolgreichen Filmbusiness halte.
 
-**Ein Film, aus dem Du regelmäßig zitierstâ¦** Tu ich nicht, weil auf große Kraft große Verantwortung folgt.
+**Ein Film, aus dem Du regelmäßig zitierst…** Tu ich nicht, weil auf große Kraft große Verantwortung folgt.
 
-**Ein Film-Musical, von dem Du alle Texte der Songs auswendig weißtâ¦** [Spider-Man 3](https://eay.cc/2007/der-tanzende-peter-parker/)! Nee, ich hab noch nix für Musicals übrig.
+**Ein Film-Musical, von dem Du alle Texte der Songs auswendig weißt…** [Spider-Man 3](https://eay.cc/2007/der-tanzende-peter-parker/)! Nee, ich hab noch nix für Musicals übrig.
 
-**Ein Film, bei dem Du mitgesungen hastâ¦** Spider-Man 3! [Awesome: I fuckin' shot that!](http://www.imdb.com/title/tt0488953/), the Beastie Boys Movie.
+**Ein Film, bei dem Du mitgesungen hast…** Spider-Man 3! [Awesome: I fuckin' shot that!](http://www.imdb.com/title/tt0488953/), the Beastie Boys Movie.
 
-**Ein Film, den jeder gesehen haben sollteâ¦** Spider-Man 3, wenn er beabsichtigt eine der schlechtesten Fortsetzungen aller Zeiten sehen zu wollen. Außerdem noch sowas wie [City of God](http://www.imdb.com/title/tt0317248/) und ja, selbstverständlich [Hot Shots 1](http://www.imdb.com/title/tt0102059/) + [2](http://www.imdb.com/title/tt0107144/).
+**Ein Film, den jeder gesehen haben sollte…** Spider-Man 3, wenn er beabsichtigt eine der schlechtesten Fortsetzungen aller Zeiten sehen zu wollen. Außerdem noch sowas wie [City of God](http://www.imdb.com/title/tt0317248/) und ja, selbstverständlich [Hot Shots 1](http://www.imdb.com/title/tt0102059/) + [2](http://www.imdb.com/title/tt0107144/).
 
-**Ein Film, den Du besitztâ¦** Es gibt zumindest nur einen Film, [den ich zwei Mal besitze](http://www.flickr.com/photos/eay/182593431/).
+**Ein Film, den Du besitzt…** Es gibt zumindest nur einen Film, [den ich zwei Mal besitze](http://www.flickr.com/photos/eay/182593431/).
 
-**Nenne einen Schauspieler, der seine Karriere nicht beim Film startete und der dich mit seinen schauspielerischen Leistungen positiv überrascht hatâ¦** [Borat](http://eay.cc/blog/2006/10/jagshemash_bora.shtml) Sagdiyev.
+**Nenne einen Schauspieler, der seine Karriere nicht beim Film startete und der dich mit seinen schauspielerischen Leistungen positiv überrascht hat…** [Borat](http://eay.cc/blog/2006/10/jagshemash_bora.shtml) Sagdiyev.
 
 **Hast Du schon einmal einen Film in einem Drive-In gesehen?** Nein, aber im Bus. Toll, oder?
 
 **Schonmal in einem Kino geknutscht?** Jedes Mal...
 
-**Ein Film, den Du schon immer sehen wolltest, bisher aber nicht dazu gekommen bistâ¦** Nicht steinigen, aber ich hab noch nie [Das Leben des Brian](http://www.imdb.com/title/tt0079470/) gesehen. Außerdem all die DVDs, die hier rumliegen, aber zu denen ich nicht komm. ([Fargo](http://www.imdb.com/title/tt0116282/), irgendwann kriesch ich dich!)
+**Ein Film, den Du schon immer sehen wolltest, bisher aber nicht dazu gekommen bist…** Nicht steinigen, aber ich hab noch nie [Das Leben des Brian](http://www.imdb.com/title/tt0079470/) gesehen. Außerdem all die DVDs, die hier rumliegen, aber zu denen ich nicht komm. ([Fargo](http://www.imdb.com/title/tt0116282/), irgendwann kriesch ich dich!)
 
 **Hast Du jemals das Kino verlassen, weil der Film so schlecht war?** Nein, ich verlasse den Kinosaal grundsätzlich erst wenn der Film zu Ende ist. So gibt's zwar auch kein Extra-Popcorn, aber man muss halt Prioritäten setzen.
 
-**Ein Film, der Dich zum Weinen gebracht hatâ¦** [Spider-Man 3](http://www.imdb.com/title/tt0413300/).
+**Ein Film, der Dich zum Weinen gebracht hat…** [Spider-Man 3](http://www.imdb.com/title/tt0413300/).
 
 **Popcorn?** Nein. Nur M&M's und Nachos mit Käse und Pepperonis.
 

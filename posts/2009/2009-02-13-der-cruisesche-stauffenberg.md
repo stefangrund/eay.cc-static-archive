@@ -24,4 +24,4 @@ Bryan Singer, der immerhin immer wieder für die leblosen Reinkarnationen von Su
 
 Historisch hat man also das ein oder andere Mal 'geschummelt', damit der Film überhaupt funktioniert und unterhaltsam wird. Und wenn man davon absieht, dass es Cruise zu keiner Zeit gelingt, seine eigene Haut abzustreifen und den Deutschen _wirklich_ zu verkörpern, dann gelingt es Valkyrie seinen Anspruch auf Unterhaltung zu erfüllen - untermauert mit der richtigen (und notwendigen!) Portion Respekt, ergo Bedrückung. Zumindest außerhalb von Deutschland. Hier jedoch ist jeder dank des Geschichtsunterricht mit dem Verlauf und Ausgang der Geschehnisse vertraut und wenn man Plan, Probleme und Ende kennt, funktionieren Heist-Movies natürlich nicht.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![2,5/5](https://eay.cc/uploads/pages/emdb/s_2-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=5\]

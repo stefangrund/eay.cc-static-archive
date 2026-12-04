@@ -16,6 +16,4 @@ short_url: "https://eay.li/cm"
 
 Verrückte Welt: Das beste Lied der Kooks ist von Ace of Base.
 
-[Embedded content](http://www.youtube.com/v/hy5gelerwdM&hl=en)
-
- ([YouTube Direktcover](http://youtube.com/watch?v=hy5gelerwdM))
+\[youtube id="hy5gelerwdM"\]

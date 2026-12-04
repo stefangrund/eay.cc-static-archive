@@ -26,7 +26,7 @@ Bei all den positiven Eindrücken reicht es dennoch nicht für viereinhalb oder 
 
 Empfehlung für alle Anwesenden!
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![4/5](https://eay.cc/uploads/pages/emdb/s_4.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=8\]
 
 [^1]: Der Mann ist ein wahrer Quell einschlägiger Komödien: Regisseur von Road Trip, Old School, Starsky & Hutch, Autor von Borat...
 [^2]: Siehe den [Vergleich mit Ey Mann - Wo is' mein Auto?](https://eay.cc/2009/dude-wheres-my-hangover/)

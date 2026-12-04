@@ -21,4 +21,4 @@ short_url: "https://eay.li/21f"
 
 [Link →](http://www.kickstarter.com/projects/gcw/gcw-zero-open-source-gaming-handheld)
 
-Vor allem die Emulationsfähigkeiten des GCW-Zero klingen gut (but seriously: Was ist das für ein beschissener Name?). Aber ich bin mal gespannt, wie man in zehn Jahren über die per Kickstarter finanzierte Konsolenschwemme von 2012/13 denken wirdâ¦
+Vor allem die Emulationsfähigkeiten des GCW-Zero klingen gut (but seriously: Was ist das für ein beschissener Name?). Aber ich bin mal gespannt, wie man in zehn Jahren über die per Kickstarter finanzierte Konsolenschwemme von 2012/13 denken wird…

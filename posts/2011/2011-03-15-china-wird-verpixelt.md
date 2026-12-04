@@ -11,6 +11,7 @@ categories:
   - "08/15"
 tags:
   - "china"
+  - "digitales diorama"
   - "netzkultur"
   - "pixelart"
 short_url: "https://eay.li/168"

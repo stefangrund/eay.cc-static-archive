@@ -26,7 +26,7 @@ Und was soll ich sagen? Wäre der Mann nicht erst 42 Jahre alt, ich würde sagen
 
 Nichtsdestotrotz kann man darüber hinwegsehen und wunderbare zwei Stunden im Star-Trek-Universum verbringen. Ob mit oder ohne Vorkenntnisse ist dabei relativ egal, wobei Kenner der Materie natürlich noch mehr Spaß haben werden. Ich alter Star-Wars-Fanboy freue mich jedenfalls wirklich, [bald](http://www.imdb.com/title/tt1408101/) wieder an Bord der Enterprise gehen zu können.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![4,5/5](https://eay.cc/uploads/pages/emdb/s_4-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=9\]
 
 [^1]: Damals noch mit anderer, etwas _verrückterer_ Besetzung: Matt Damon als Kirk, Adrien Brody als Spock und Gary Sinise als Pille. Ja, da war wohl wer auf die Physiognomie fixiert.
 [^2]: Chris Pine, der Darsteller von Kirk, bewegt sich so gekonnt auf dem Parkett des Actionfilms und der Komödie, wie es zuvor nur Harrison Ford in Star Wars und Indiana Jones getan hat.

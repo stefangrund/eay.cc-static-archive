@@ -21,6 +21,6 @@ Jedenfalls habe ich es tatsächlich geschafft, mich bis Mittwoch durch den über
 
 Wow. Wie gesagt, für mich ist Watchmen ein recht zweischneidiges Schwert. Zum einen ganz, ganz großes Kino, zum anderen etliche Seiten, die mit der Entwicklung der unspektakulärsten Figuren vergeudet werden. Am Ende des Comics überwiegt allerdings ganz klar die Haben-Seite: ![](https://eay.cc/uploads/2009/watchmen_c3.jpg) noch nie war ich beim Lesen eines Comics so von der Genialität der Story insgesamt, sowie jeglicher Kleinigkeiten begeistert. Jeder Dialog scheint sorgsamst formuliert worden zu sein und so kommt es, dass der ein oder andere wahrhaftig großartige Satz fällt, wie man es sonst nur aus ganz großer Weltliteratur kennt. Man erahnt, jeder der jemals was für Comics übrig gehabt hat (und jeder andere auch), sollte sich Watchmen zu Gemüte führen. Es ist zwar dann und wann zäh und ich persönlich fand das Ende ziemlich schwach und unbefriedigend, aber bekanntlich ist ja der Weg das Ziel. Und was für ein Weg das hier ist, hui.
 
-**» [Watchmen-Gesamtausgabe bei Amazon](http://www.amazon.de/exec/obidos/ASIN/386607607X/eayznet-21), 436 Seiten, â¬ 29,95.**
+**» [Watchmen-Gesamtausgabe bei Amazon](http://www.amazon.de/exec/obidos/ASIN/386607607X/eayznet-21), 436 Seiten, € 29,95.**
 
 **» [Review zur Watchmen-Verfilmung](https://eay.cc/2009/watchmen-film-review/).**

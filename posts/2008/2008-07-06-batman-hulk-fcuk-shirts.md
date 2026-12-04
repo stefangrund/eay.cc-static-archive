@@ -26,4 +26,4 @@ Und falls sich jemand mehr auf Edward Norton als [Hulk](http://www.imdb.com/titl
 
 [![](https://eay.cc/uploads/2008/fcukhulk.jpg)](http://www.frenchconnection.com/category/mens+hulktees/hulk+tees.htm)
 
-Die Shirts kosten alle zwischen 20 und 25 Pfund (+ Â£10 Versand).
+Die Shirts kosten alle zwischen 20 und 25 Pfund (+ £10 Versand).

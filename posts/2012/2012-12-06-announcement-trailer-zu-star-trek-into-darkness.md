@@ -1,5 +1,5 @@
 ---
-title: "Announcement-Trailer zu âStar Trek Into Darknessâ"
+title: "Announcement-Trailer zu „Star Trek Into Darkness“"
 date: "2012-12-06"
 published_at: "2012-12-06T09:16:34Z"
 id: "22790"

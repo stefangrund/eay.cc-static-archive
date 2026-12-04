@@ -16,6 +16,4 @@ short_url: "https://eay.li/gy"
 
 Passend zum [.gif der Woche von neulich altlich](https://eay.cc/2009/gif-der-woche-28/): Every single Kramer entrance in chronological order. Ja, das verspricht 370,2 Sekunden groben Unfug...
 
-[Embedded content](http://www.youtube.com/v/XXSGV5wEv1o&hl=de&fs=1&)
-
- ([YouTube Direktkramer](http://www.youtube.com/watch?v=XXSGV5wEv1o), [via](http://www.fuenf-filmfreunde.de/2009/10/20/every-single-kramer-entrance-in-chronological-order/))
+\[youtube id="XXSGV5wEv1o"\] ([via](http://www.fuenf-filmfreunde.de/2009/10/20/every-single-kramer-entrance-in-chronological-order/))

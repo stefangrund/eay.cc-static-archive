@@ -18,8 +18,6 @@ short_url: "https://eay.li/c9"
 
 Uwe Boll hat ja bekanntlich bei den [diesjährigen Razzie Awards](http://de.wikipedia.org/wiki/Goldene_Himbeere_2009), die Goldene Himbeere für das schlechteste Lebesnwerk abgeräumt. Und wie "die deutsche Antwort auf Ed Wood" halt so ist, hat er es sich nicht nehmen lassen, die Jury selbst für die Auszeichnung zu danken:
 
-[Embedded content](http://www.youtube.com/v/mm3G5HzW_Rg&hl=de&fs=1)
-
- ([YouTube Direktuwe](http://www.youtube.com/watch?v=mm3G5HzW_Rg), [via](http://popmoderne.wordpress.com/2009/02/22/uwe-boll-greets-the-razzie-award-committee/))
+\[youtube id="mm3G5HzW\_Rg"\] ([via](http://popmoderne.wordpress.com/2009/02/22/uwe-boll-greets-the-razzie-award-committee/))
 
 Ich bleib [dabei](https://eay.cc/2008/visiting-uwe/): super Typ, der Uwe.

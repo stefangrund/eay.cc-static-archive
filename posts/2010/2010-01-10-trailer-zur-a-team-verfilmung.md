@@ -22,4 +22,4 @@ short_url: "https://eay.li/ax"
 
 [http://www.televisiontunes.com/download.php?f=A-Team\_%28The%29](http://www.televisiontunes.com/download.php?f=A-Team_%28The%29)
 
-Auch wenn gerade die letzte Szene _etwas_ over the top ist und man deutlich mehr mit der unverkennbaren Titelmusik hätte machen können, so verspreche ich mir seit Sichtung des Trailers dennoch ne ganze Menge und hoffe, dass es vielleicht ein Action-Spaß Ã¡ la [Stirb Langsam 4.0](https://eay.cc/2007/geh-ins-kino-oder-stirb-langsam/) wird. (via [Equilibrium](http://www.equilibriumblog.de/wordpress/2010/01/10/fantraeume-werden-wahr-the-a-team-trailer-ist-da/))
+Auch wenn gerade die letzte Szene _etwas_ over the top ist und man deutlich mehr mit der unverkennbaren Titelmusik hätte machen können, so verspreche ich mir seit Sichtung des Trailers dennoch ne ganze Menge und hoffe, dass es vielleicht ein Action-Spaß à la [Stirb Langsam 4.0](https://eay.cc/2007/geh-ins-kino-oder-stirb-langsam/) wird. (via [Equilibrium](http://www.equilibriumblog.de/wordpress/2010/01/10/fantraeume-werden-wahr-the-a-team-trailer-ist-da/))

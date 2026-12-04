@@ -11,6 +11,7 @@ categories:
   - "08/15"
 tags:
   - "animation"
+  - "digitales diorama"
   - "frontend"
   - "technologie"
   - "webgl"

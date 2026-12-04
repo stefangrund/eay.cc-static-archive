@@ -23,6 +23,6 @@ Welch ein wunderbarer Tag das für Yahoo sein muss?! Nutzt man ja auch viel zu s
 
 **Update:** Während alle anderen wohl heute Nachmittag wieder ihre Portion Google bekommen haben, stehe ich immer noch vor verschlossenen Türen. Stefan Niggemeier hat diese fiese Googlelosigkeit [auf den Punkt gebracht](http://www.stefan-niggemeier.de/blog/googlelos/):
 
-> Das Gefühl ist schlimm. So kündigt sich in unseren Zeiten die Apokalypse an: "Google ist down". Der Anfang vom Ende. Beunruhigende Gedanken: â¦soeben ist nun auch in den südlichen Server ein Flugzeug gestürztâ¦
+> Das Gefühl ist schlimm. So kündigt sich in unseren Zeiten die Apokalypse an: "Google ist down". Der Anfang vom Ende. Beunruhigende Gedanken: …soeben ist nun auch in den südlichen Server ein Flugzeug gestürzt…
 
 **Update am Morgen:** Es geht wieder! Es geht wieder!

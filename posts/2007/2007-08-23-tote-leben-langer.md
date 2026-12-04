@@ -16,4 +16,4 @@ tags:
 short_url: "https://eay.li/wt"
 ---
 
-Wenn verstorbene Musiker wie John Lennon (â  1980), Elvis Presley (â  1977), Tupac Shakur (â  1996) und Notorious B.I.G. (â  1997) auch post mortem fast jedes Jahr neue Lieder und Alben veröffentlichen, dann frage ich mich, ob auch ich weitere Blogeinträge veröffentlichen werde nachdem ich das Zeitliche gesegnet habe? Gibt's da schon ein Wordpress-Plugin für?
+Wenn verstorbene Musiker wie John Lennon († 1980), Elvis Presley († 1977), Tupac Shakur († 1996) und Notorious B.I.G. († 1997) auch post mortem fast jedes Jahr neue Lieder und Alben veröffentlichen, dann frage ich mich, ob auch ich weitere Blogeinträge veröffentlichen werde nachdem ich das Zeitliche gesegnet habe? Gibt's da schon ein Wordpress-Plugin für?

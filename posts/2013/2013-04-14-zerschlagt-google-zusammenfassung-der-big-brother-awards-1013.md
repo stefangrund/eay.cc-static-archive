@@ -1,5 +1,5 @@
 ---
-title: "\"Zerschlagt Google\", Zusammenfassung der Big Brother Awards 2013"
+title: "„Zerschlagt Google“, Zusammenfassung der Big Brother Awards 2013"
 date: "2013-04-14"
 published_at: "2013-04-14T01:08:20Z"
 id: "1194"

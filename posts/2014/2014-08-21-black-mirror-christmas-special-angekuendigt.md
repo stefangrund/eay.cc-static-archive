@@ -21,6 +21,6 @@ short_url: "https://eay.li/2ia"
 
 [Link →](http://www.theguardian.com/tv-and-radio/2014/aug/21/charlie-brooker-black-mirror-christmas-special-channel-4)
 
-> The special is a single feature-length tale with three intertwined storylines. âI always enjoy a good ghost story at Christmas, and I´m a sucker for the Amicus compendium horror movies of the 70s,â Brooker told the Radio Times. âOur aim is to create the Black Mirror equivalent of that.â
+> The special is a single feature-length tale with three intertwined storylines. “I always enjoy a good ghost story at Christmas, and I´m a sucker for the Amicus compendium horror movies of the 70s,” Brooker told the Radio Times. “Our aim is to create the Black Mirror equivalent of that.”
 
 Wer [mein Review der ersten Staffel](https://eay.cc/2012/black-mirror/) kennt, weiß, wie sehr mich das freut. (via [Nerdcore](http://www.crackajack.de/2014/08/21/black-mirror-christmas-special/))

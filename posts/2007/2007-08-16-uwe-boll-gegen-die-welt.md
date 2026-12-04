@@ -23,4 +23,4 @@ Aber [Uwe Boll](http://www.imdb.com/name/nm0093051/) kann auch anders. Da gibt e
 
 Dennoch: Ob man die Filme von Boll nun gut oder [schlecht](http://www.filmstarts.de/datenbank/8536,Uwe%20Boll/filmographie.html) findet, die Anfangsszene von Postal (als [Video nach dem Klick](https://eay.cc/2007/uwe-boll-gegen-die-welt/)) ist durchaus unterhaltsam, wenn auch alles andere als politisch korrekt - aber genau so mag's die eayz-Gang ja, Herr Boll.
 
-[Embedded content](http://www.youtube.com/v/Vt_tv7t79WY)
+\[youtube id="Vt\_tv7t79WY"\]

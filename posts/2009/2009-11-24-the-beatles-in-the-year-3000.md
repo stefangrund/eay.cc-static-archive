@@ -22,6 +22,4 @@ Hier eine kleine [Mockumentary](https://eay.cc/tag/mockumentary/) aus dem Jahr 3
 
 Sehr nice, aber ich frage mich, ob es seit dem Internet überhaupt noch möglich ist, dass die Generationen nach uns Probleme haben unser Leben und unsere Kultur nachzuvollziehen. Schließlich speichern wir alles für immer. Also sofern keine Emmerich'sche Weltuntergangsvision eintritt und alles dem Erdboden gleich macht, dürften es Geschichtsbuchautoren _demnächst_ erheblich einfacher haben.
 
-[Embedded content](http://www.youtube.com/v/3Z2vU8M6CYI&hl=de_DE&fs=1&)
-
- ([YouTube Direktdoku](http://www.youtube.com/watch?v=3Z2vU8M6CYI), [via](http://www.nerdcore.de/wp/2009/11/24/beatles-3000/))
+\[youtube id="3Z2vU8M6CYI"\] ([via](http://www.nerdcore.de/wp/2009/11/24/beatles-3000/))

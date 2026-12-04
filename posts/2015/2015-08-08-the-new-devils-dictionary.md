@@ -23,4 +23,4 @@ short_url: "https://eay.li/2pj"
 
 > query (v.): To request a list of pornographic websites.
 
-> Zune (n.): A brown gravestone with the engraving: âhere lies imitation.â
+> Zune (n.): A brown gravestone with the engraving: “here lies imitation.”

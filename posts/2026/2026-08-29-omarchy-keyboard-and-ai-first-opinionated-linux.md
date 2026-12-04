@@ -26,9 +26,11 @@ geo_longitude: "6.683035"
 
 [Link →](https://omarchy.org/)
 
+\[warning small\]**Update, 14.09.:** Mir war bei Verfassen dieses Beitrags nicht klar, _wie_ problematisch DHH, der Autor von Omarchy ist, oder dass der Begriff des "Rice"/"Ricing", was die Customi­zation des Betriebs­systems beschreibt, einen rassistischen Ursprung hat. Ich habe diesen Post daher folgender­maßen aktualisiert: 1. Links zu DHHs Website entfernt, 2. Vorkomm­nisse von "Ricing", wo es inhalt­lich Sinn, macht durch Customi­zation ersetzt. Schließlich habe ich all die Hinter­gründe nochmals [in diesem neuen Blog­eintrag](https://eay.cc/2026/nachtrag-zu-omarchy-dhh-und-ricing/) ausführ­lich behandelt.\[/warning\]
+
 Kurze Lebendmeldung aus dem Krankenlager: Ich liege seit gestern Abend halbwegs flach, was 1. unge­wöhn­lich für mich ist und 2. insbesondere da es dem Rest der Familie gut geht (hoffen wir, dass das so bleibt!).
 
-Heute hatte ich jedenfalls tagsüber genug Gelegen­heit, zwischen Couchschlaf und dem FC‑Spiel – ein sehr schöner Auftakt, [siehe meinen Mastodon‑Post](https://eay.social/@eay/117179600170828424) – mich durch YouTube zu klicken [^1]. Dabei wurde mir immer wieder [Omarchy](https://omarchy.org/) vorge­setzt, die seit letztem Jahr von [David Heinemeier Hansson](https://dhh.dk/) entwickelte Linux-Distri­bution, die gerade in Version 4.0 "Quattro" erschienen ist und sich auf die Fahnen geschrieben hat, gut auszu­sehen, Keyboard- und AI-first zu sein und natürlich opinionated von ihrem Autor zu sein. Dass ich den [aus offen­sicht­lichen Gründen](https://tekin.co.uk/2025/09/the-ruby-community-has-a-dhh-problem) schwierig finde, ist klar.
+Heute hatte ich jedenfalls tagsüber genug Gelegen­heit, zwischen Couchschlaf und dem FC‑Spiel – ein sehr schöner Auftakt, [siehe meinen Mastodon‑Post](https://eay.social/@eay/117179600170828424) – mich durch YouTube zu klicken [^1]. Dabei wurde mir immer wieder [Omarchy](https://omarchy.org/) vorge­setzt, die seit letztem Jahr von David Heinemeier Hansson [^2] entwickelte Linux-Distri­bution, die gerade in Version 4.0 "Quattro" erschienen ist und sich auf die Fahnen geschrieben hat, gut auszu­sehen, Keyboard- und AI-first zu sein und natürlich opinionated von ihrem Autor zu sein. Dass ich den [aus offen­sicht­lichen Gründen](https://tekin.co.uk/2025/09/the-ruby-community-has-a-dhh-problem) schwierig finde, ist klar.
 
 \[youtube id="F7fe9pa8OeE"\]
 
@@ -38,7 +40,9 @@ Klar, auf den Schultern von Giganten und unter Einsatz einer Trilliarde Tokens, 
 
 * * *
 
-**Update, 31.08:** [Auf Mastodon](https://chaos.social/@libewa/117181212265363324)/in den Kommentaren hat [libewa](https://chaos.social/@libewa/) richtigerweise angemerkt, dass es diese Individualisierung, genannt [Ricing](https://dev.to/nucleofusion/complete-beginners-guide-to-linux-ricing-4i0e), schon immer gab und man vielleicht nicht seinen eigenen "Rice mit Extra-Bash als Distro ver­kaufen und dafür Millionen sammeln" sollte – vor allem wenn man die darunter liegenden Sicherheits­konzepte nicht vollends durch­blickt. Und natür­lich finden sich solche Probleme auch bei Omarchy Quattro sofort: “[Omarchy: Any User Process Can Escalate to Root](https://0xcc.io/posts/omarchy-root-creds/)”. Oh-oh.
+\[warning small\]**Update, 14.09.:** Bei "Rice"/"Ricing" handelt es sich um einen abwertenden Begriff mit rassis­tischem Ursprung. Ich habe ihn hier wo inhaltlich sinnvoll gestrichen und durch Customi­zation ersetzt. Mehr Infos dazu [in diesem neuen Blog­eintrag](https://eay.cc/2026/nachtrag-zu-omarchy-dhh-und-ricing/).\[/warning\]
+
+**Update, 31.08:** [Auf Mastodon](https://chaos.social/@libewa/117181212265363324)/in den Kommentaren hat [libewa](https://chaos.social/@libewa/) richtiger­weise angemerkt, dass es diese Individualisierung, genannt Ricing [^3], schon immer gab und man vielleicht nicht seinen eigenen "Rice mit Extra-Bash als Distro ver­kaufen und dafür Millionen sammeln" sollte – vor allem wenn man die darunter liegenden Sicherheits­konzepte nicht vollends durch­blickt. Und natür­lich finden sich solche Probleme auch bei Omarchy Quattro sofort: “[Omarchy: Any User Process Can Escalate to Root](https://0xcc.io/posts/omarchy-root-creds/)”. Oh-oh.
 
 Kurz zur Konkretisierung: Dass die AI-erarbeitete Linux-Distribution eines Linux-Neulings nicht ideal ist, war zu erwarten – wenn auch nicht so schlimm. Aller­dings ging es mir darum nicht: Was ich an dem Projekt interessant finde, ist das jemand mit vergleichs­weise geringen Mitteln (außer Zeit und natürlich dem Geld für die Trilliarde Tokens) in der Lage ist, sowas umzu­setzen. Stellen wir uns jetzt mal vor, hier wäre kein Blender, sondern jemand am Werk, der oder die genau weiß, was er oder sie tut. Und das stimmt mich positiv.
 
@@ -46,8 +50,14 @@ Und nochmal zu DHH: [Matt Birchler](https://birchtree.me/) hat [in seinem Podcas
 
 > It's gotten quite a bit of press. And it's because DHH is a really annoying, kind of evil guy in some ways. Let's just say extremely problematic. But anyway, he gets attention.
 
-Und auch das stimmt natürlich. Omarchy ist nur eine weitere Distribution. Ricing ist bei allen von diesen möglich. Und das hier ist nur bekannt, weil DHH bekannt ist.
+Und auch das stimmt natürlich. Omarchy ist nur eine weitere Distribution. Ricing Customization ist bei allen von diesen möglich. Und das hier ist nur bekannt, weil DHH bekannt ist.
 
-Was ich also hätte schreiben sollen: AI-basiertes Ricing stimmt mich positiv was die Zukunft von Personal Computing angeht, in der man sein System (dann hoffent­lich sicher) einstellen kann, wie es einem beliebt.
+Was ich also hätte schreiben sollen: AI-basiertes Ricing Customization stimmt mich positiv was die Zukunft von Personal Computing angeht, in der man sein System (dann hoffent­lich sicher) einstellen kann, wie es einem beliebt.
+
+* * *
+
+**Update, 14.09.:** [Ein großer Nachtrag bzgl. Omarchy, DHH und "Ricing".](https://eay.cc/2026/nachtrag-zu-omarchy-dhh-und-ricing/)
 
 [^1]: Falls Google fragt, lebe ich jetzt in einem Hotel ist Bratislava.
+[^2]: **Update, 14.09.:** Link zu seiner persönlichen Website entfernt.
+[^3]: **Update, 14.09.:** Link auf eine Definition des Begriffs entfernt, die den problematischen Hintergrund außen vor ließ.

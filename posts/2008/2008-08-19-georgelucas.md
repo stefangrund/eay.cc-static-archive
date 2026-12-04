@@ -7,6 +7,8 @@ slug: "georgelucas"
 permalink: "https://eay.cc/2008/georgelucas/"
 author: "Stefan Grund"
 format: "standard"
+categories:
+  - "English"
 tags:
   - "filme"
   - "george lucas"

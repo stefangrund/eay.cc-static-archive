@@ -25,7 +25,7 @@ Denn »Kingsman« hat wirklich alles, was einen guten Spionagefilm ausmacht: Rü
 
 Wer – wie auch der Überagent und der Bösewicht in »Kingsman« ganz intertextuell von sich verraten – an den alten, übertriebenen Bonds Gefallen fand, wird auch hieran seine Freude haben. Für mich _der_ Agentenfilm der letzten Jahre. Teil 2, der dank abgehakter Originstory gleich loslegen dürfte, darf liebend gerne kommen.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![4,5/5](https://eay.cc/uploads/pages/emdb/s_4-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=9\]
 
 [^1]: Die die Freude auf [das Jahresende](https://eay.cc/2014/the-force-awakens/) nochmal haben ansteigen lassen!
 [^2]: \*verächtlichen Blick auf Marvel, Transformers & Co. werf\*

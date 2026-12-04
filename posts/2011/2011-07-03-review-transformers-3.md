@@ -27,6 +27,6 @@ Die nicht-computeranimierte spielende Zunft ist gewohnt solides Beiwerk. [Shia L
 
 Dennoch: »[Transformers 3](http://www.imdb.com/title/tt1399103/)« ist und bleibt ein auf Hochglanz polierter Wutanfall. Und Michael Bay ist und bleibt ein 13 jähriger Junge, der bei [Syd Field](http://de.wikipedia.org/wiki/Syd_Field) die Filmschule geschwänzt hat und lieber einen zweieinhalb Stungen langen Showdown inszeniert. Was wiederum ein jeder, der selbst mal ein 13 jähriger Junge war, mehr als nachvollziehen kann. Oh ja.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![3,5/5](https://eay.cc/uploads/pages/emdb/s_3-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=7\]
 
 \[audio src="https://eay.cc/uploads/audio/transformingsound.mp3"\]

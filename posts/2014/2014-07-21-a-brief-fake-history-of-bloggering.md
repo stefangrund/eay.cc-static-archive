@@ -9,6 +9,7 @@ author: "Stefan Grund"
 format: "link"
 categories:
   - "08/15"
+  - "English"
 tags:
   - "blogging"
   - "fake"
@@ -20,6 +21,6 @@ short_url: "https://eay.li/2hk"
 
 [Link →](http://www.themorningnews.org/article/a-brief-history-of-bloggering)
 
-> âAfter the internet, it was an obvious next step,â says Al Gore, in that Al Gore kind of way. âPeople were all like, 'Before we invent social networking, we really need to start somewhere else. So how about blogging?´â
+> “After the internet, it was an obvious next step,” says Al Gore, in that Al Gore kind of way. “People were all like, 'Before we invent social networking, we really need to start somewhere else. So how about blogging?´”
 
 I remember all of this.

@@ -11,6 +11,7 @@ categories:
   - "08/15"
 tags:
   - "blogging"
+  - "kirby cms"
 short_url: "https://eay.li/3ux"
 content_copy:
   - "https://bsky.app/profile/eay.social/post/3llcyrngvcc2h"

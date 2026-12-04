@@ -29,4 +29,4 @@ Womit wir beim einzigen Problem des Films angelangt wären: Ledgers Joker ist de
 
 Man könnte es auch so sehen: Heath Ledger hat den Joker mit in sein Grab genommen. Eine bessere Interpretationen des Psycho-Clowns ist kaum mehr möglich.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![5/5](https://eay.cc/uploads/pages/emdb/s_5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=10\]

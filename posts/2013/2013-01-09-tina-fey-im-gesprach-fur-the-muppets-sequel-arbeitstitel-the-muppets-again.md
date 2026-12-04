@@ -1,5 +1,5 @@
 ---
-title: "Tina Fey im Gespräch für »The Muppets«-Sequel (Arbeitstitel: »The Muppets... again«)"
+title: "Tina Fey im Gespräch für »The Muppets«-Sequel (Arbeitstitel: »The Muppets... again«)"
 date: "2013-01-09"
 published_at: "2013-01-09T10:47:53Z"
 id: "678"

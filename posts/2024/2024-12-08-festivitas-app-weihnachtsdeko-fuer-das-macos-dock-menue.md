@@ -27,4 +27,4 @@ geo_longitude: "6.682998"
 
 > Festivitas brings the holiday spirit to your Mac with festive lights for the dock and menu bar.
 
-Festliche kleine 4-Dollar-App von [Simon Støvring](https://mastodon.social/@simonbs), dem Entwickler u.a. von [Datajar](https://datajar.app/), [Runestone](https://runestone.app/) und [Scriptable](https://scriptable.app/), die ich alle nutze.
+Festliche kleine 4-Dollar-App von [Simon B. Støvring](https://mastodon.social/@simonbs), dem Entwickler u.a. von [Datajar](https://datajar.app/), [Runestone](https://runestone.app/) und [Scriptable](https://scriptable.app/), die ich alle nutze.

@@ -17,7 +17,7 @@ tags:
 short_url: "https://eay.li/h9"
 ---
 
-![](https://eay.cc/uploads/2008/eagleeye.jpg)Politiker diesseits und jenseits des großen Teichs tauschen seit einigen Jahren sehenden Auges unsere Freiheit gegen eine vage Wunschvorstellung von Schutz vor irgendeinem Hirngespinst ein. Und unsere täglich (und gerne) verwendete Technik macht es ihnen einfacher denn je. Nun kann man sich der filmischen Kritik dieser Totalüberwachung auf die äußerst unterhaltsame und dementsprechend viel schwerer zu vermittelnde Art und Weise nähern, wie es [die Coens dieser Tage](https://eay.cc/2008/du-weist-dass-du-nichts-weist/) getan haben, oder man geht den einfacheren Weg und produziert einen rasanten, erfolgsgarantierten Action-Kracher Ã¡ la [Eagle Eye](http://www.imdb.com/title/tt1059786/).
+![](https://eay.cc/uploads/2008/eagleeye.jpg)Politiker diesseits und jenseits des großen Teichs tauschen seit einigen Jahren sehenden Auges unsere Freiheit gegen eine vage Wunschvorstellung von Schutz vor irgendeinem Hirngespinst ein. Und unsere täglich (und gerne) verwendete Technik macht es ihnen einfacher denn je. Nun kann man sich der filmischen Kritik dieser Totalüberwachung auf die äußerst unterhaltsame und dementsprechend viel schwerer zu vermittelnde Art und Weise nähern, wie es [die Coens dieser Tage](https://eay.cc/2008/du-weist-dass-du-nichts-weist/) getan haben, oder man geht den einfacheren Weg und produziert einen rasanten, erfolgsgarantierten Action-Kracher à la [Eagle Eye](http://www.imdb.com/title/tt1059786/).
 
 In Eagle Eye setzt man dabei auf bewährte Handlungsmuster: 08/15-Typ Jerry sieht sich urplötzlich in eine Verschwörung um seine Person verzettelt. Seine Flucht vor FBI und Militärs wird dabei von einer unbekannten Frauenstimme, die scheinbar sämtliche Technik fernzusteuern weiß, per Handy koordiniert. Die Telefonstimme lässt Jerry auf Rachel treffen, die ebenfalls von der Telefonstimme kontrolliert wird. Zusammen sollen sie verschiedene (terroristische?) Aktionen für die Unbekannte durchführen. Doch - oh Wunder - nichts scheint wie es ist und Gut und Böse verschwimmen...
 
@@ -25,4 +25,4 @@ Die größte Leistung des Films ist noch sein Umgang mit dem amerikanischen Patr
 
 Hätte man sich konsequent dem Trash verschrieben - oder gleich einen vernünftigen Film gemacht -, mein Urteil hätte deutlich besser ausgesehen. So bleibt Eagle Eye aber nur ein durchschnittlich unterhaltsamer, unterdurchschnittlich glaubwürdiger RTL-Sonntagabend-Streifen, der immerhin beim 12 jährigen Sohn von Max Mustermann Gefallen finden wird.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![1,5/5](https://eay.cc/uploads/pages/emdb/s_1-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=3\]

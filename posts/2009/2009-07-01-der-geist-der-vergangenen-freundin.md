@@ -23,7 +23,7 @@ Der Womanizer ist in jeder Hinsicht ein zweischneidiges Schwert. Zum einen ist's
 
 Womit wir bei der anderen Seite der, so die deutsche Tagline, "Nacht der Ex-Freundinnen" wären: What the fuck? Ein toter Playboy-Onkel, der von niemand geringerem als Michael Douglas verkörpert wird und seinen zuvor so selbstsicheren und -bewussten Neffen mit drei Geistern vor dem Verderben retten will und dabei fast in den Wahnsinn treibt? Seriously? Klingt wie Ende der 80er, prädestiniert zum Recycling im werktäglichen Sat.1-Abendprogramm. Aber gerade das, denke ich, ist es, was den Reiz des Films ausmacht: Ich habe den Film völlig unwissend, um seine Handlung, lediglich wegen der Empfehlung angesehen und ständig schwirrte mir ein "Das kann doch nicht deren ernst sein?" durch den Kopf. Und das, liebe Filmschaffende, kann manchmal auch etwas gutes bedeuten. Was es hier tat. (Dass Der Womanizer letztendlich doch wieder in die altbekannten Handlungsmuster verfällt, ist zwar schade, aber hey: der Weg ist das Ziel.)
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![3/5](https://eay.cc/uploads/pages/emdb/s_3.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=6\]
 
 [^1]: eayz.net - Puts the Quality back in Film Reviews!
 [^2]: Und das ohne Hugh Grant, der zumindest für mich schon einige dieser herzzerreißenden Komödien ins überaus Erträgliche gerettet hat.

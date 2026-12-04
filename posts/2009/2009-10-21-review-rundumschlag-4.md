@@ -30,7 +30,7 @@ Da ich während [meines Praktikums](https://eay.cc/2009/8998/) und in der ersten
 
 Nein, man hat es hier wahrlich nicht mit der seichten Komödie zu tun, die manch einer bei den Namen erwartet hätte. Vielmehr ist "Funny People" eine wahre Tragödie - die, auch bedingt durch das Setting, zu Scherzen aufgelegt ist. Ganz Apatow bewegt sich der Humor dabei unter der Gürtellinie, verfehlt sein Ziel meistens jedoch nicht. Ärgerlich ist dabei nur, dass die eigentlichen Auftritte der Comedians die humorigen Tiefpunkte darstellen. Alltagssituationen und beiläufige Äußerungen weisen da viel mehr Witz auf. Womit wir auch bei der Stärke des Films wären: der Alltäglichkeit der Handlung. Was hier passiert, passiert tausende Male am Tag. Und genau so witzig und unterhaltsam ist "Wie das Leben so spielt". Oder eben nicht.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![3/5](https://eay.cc/uploads/pages/emdb/s_3.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=6\]
 
 ### Die nackte Wahrheit
 
@@ -38,7 +38,7 @@ Nein, man hat es hier wahrlich nicht mit der seichten Komödie zu tun, die manch
 
 Über den Ausgang des Films müssen wir hier keine Worte verlieren, den kann jeder auf Anhieb richtig erraten. Widmen wir uns also dem Weg zum Ziel: Während Katherine Heigl lediglich Stangenware ist, hat man den selbstsicheren TV-Playboy mit Gerard Butler so perfekt besetzt, dass einem das Zusehen und -hören wirklich Spaß macht. Leider hat man jedoch davon abgesehen ihn alleine für 96 Minuten vor die Kamera zu setzen, wodurch das Endergebnis solide, aber nicht umwerfend oder geschweige denn innovativ geworden ist. Sprich: Kann man machen, muss man aber nicht. (Und nur am Rande, weil's mich im Kino wohl als einzigen gestört hat: der Film ist beschissen geschnitten, aber maybe that's just me...)
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![2/5](https://eay.cc/uploads/pages/emdb/s_2.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=4\]
 
 ### Oben
 
@@ -48,6 +48,6 @@ Was sich nun nach der umfassenden Nacherzählung von Ellie & Carls Leben anhört
 
 "Oben" ist meiner bescheidenen Meinung nach der bisher beste Pixar-Film und ein wirklich, wirklich, wirklich fantastischer Film. Das ist Kino wie es sein soll. Die Herren Docter und Peterson, ich ziehe meinen virtuellen Hut.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![5/5](https://eay.cc/uploads/pages/emdb/s_5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=10\]
 
 [^1]: Keine Ahnung, was Luketic [bisher so geleistet hat](http://www.imdb.com/name/nm0525659/), aber er ist immerhin im Gespräch für das Remake des besten Psychodelic-SciFi-Steifen aller Zeiten: Barbarella. Streng dich also an, Junge!

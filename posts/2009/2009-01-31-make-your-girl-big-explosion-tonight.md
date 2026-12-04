@@ -17,6 +17,4 @@ short_url: "https://eay.li/2l"
 
 Wer dieser Tage ins Kino geht, bekommt dort eventuell diesen Werbespot vorgesetzt. Zwar gibt's hier wieder eine warnende, mit erhobenem Zeigefinger vermittelte Botschaft - jedoch auf eine überraschend unterhaltsame Art und Weise. Da könnten sich [andere](http://anonym.to/?http://www.hartabergerecht.de/) ruhig mal eine Scheibe von abschneiden.
 
-[Embedded content](http://www.youtube.com/v/kJVoIUrpsHk&hl=de&fs=1)
-
- ([YouTube Direkthaustürspam](http://de.youtube.com/watch?v=kJVoIUrpsHk))
+\[youtube id="kJVoIUrpsHk"\]

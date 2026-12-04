@@ -19,4 +19,4 @@ short_url: "https://eay.li/20w"
 
 [Link →](https://itunes.apple.com/de/app/google-maps/id585027354?mt=8)
 
-Mapsgate ist vorüber und Apple Maps kann endlich in den âStandard-Apps, die ich nie benutzeâ-Ordner verschoben werden! Nach Gmail schon die zweite richtig gute iOS-App von Google.
+Mapsgate ist vorüber und Apple Maps kann endlich in den „Standard-Apps, die ich nie benutze“-Ordner verschoben werden! Nach Gmail schon die zweite richtig gute iOS-App von Google.

@@ -35,7 +35,7 @@ Forummäßig leider nicht mehr, nur irgendwelche jobbedingten Programmier-Nerd-F
 
 Chapeu Mr. Eay. Selbst keinen grandiosen Einfall für 'ne Frage, aber trotzdem immer einen Plan um uns was interessantes zu entlocken. ; )
 
-Frage: Wenn du dir wünschen könntest, mit einer berühmten Persönlichkeit (verstorben oder lebendig) deiner Wahl aktiv in einem Forum Ã¡ la Eayz zu sein, wer wäre das?
+Frage: Wenn du dir wünschen könntest, mit einer berühmten Persönlichkeit (verstorben oder lebendig) deiner Wahl aktiv in einem Forum à la Eayz zu sein, wer wäre das?
 
 Antwort: Wahrscheinlich fällt mir später noch jemand anderes ein, aber für jetzt wäre das wohl Helge Schneider. Selbstverständlich wäre er dann Internet affin. Ich bin der festen Überzeugung, dass ein Helge Schneider ein jedes Forum zu 100% bereichern kann!
 

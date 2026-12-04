@@ -20,4 +20,4 @@ short_url: "https://eay.li/gs"
 
 Ich habe zwar nur eine vage Vorstellung keine Ahnung wie so eine Tesla-Spule funktioniert, aber ich habe gesehen, dass man sie singen lassen kann - und ihr könnt das nach dem Klick auch. Ganz großes naturwissenschaftliches Damentennis.
 
-[Embedded content](http://www.youtube.com/v/3ff_AXVlo9U)
+\[youtube id="3ff\_AXVlo9U"\]

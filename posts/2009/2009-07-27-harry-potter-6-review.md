@@ -25,7 +25,7 @@ Doch wenngleich "Der Halbblutprinz" den narrativen Stillstand propagiert, ist er
 
 Kurzum: trotz der erwähnten Schwächen, der vielleicht bisher beste Potter [^4], an dem sich die zwei [Heiligtümer des Todes](http://www.imdb.de/title/tt0926084/) erstmal werden messen müssen.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![3/5](https://eay.cc/uploads/pages/emdb/s_3.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=6\]
 
 [^1]: Auch wenn gerade die Filme unter [Chris Columbus](http://www.imdb.com/name/nm0001060/), der auch für die unsäglichen [Fantastic Four](https://eay.cc/2007/ruin-of-the-silver-surfer/)-Verfilmungen mitverantwortlich war, harte Kost sind...
 [^2]: ... und natürlich Neville!

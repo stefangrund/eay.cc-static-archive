@@ -9,6 +9,7 @@ author: "Stefan Grund"
 format: "link"
 categories:
   - "08/15"
+  - "English"
 tags:
   - "klimawandel"
 external_url: "https://www.reuters.com/world/world-registers-hottest-day-ever-recorded-july-3-2023-07-04/"

@@ -18,4 +18,4 @@ tags:
 short_url: "https://eay.li/t5"
 ---
 
-[![](https://eay.cc/uploads/2008/tellalie.jpg "Â© by Henry Hadlow")](http://dlow.org/index.php?/project/tell-a-lie/) Die kleine Fotoserie [Tell a lie](http://dlow.org/index.php?/project/tell-a-lie/) von Herny Hadlow und Ed Cornish zeigt einfach und eindrucksvoll wie man gängige Photoshop-Techniken imitieren kann. So kann sich jeder ausradieren, färben und unscharf machen lassen. Ohne Photoshop. Sehr nett.
+[![](https://eay.cc/uploads/2008/tellalie.jpg "© by Henry Hadlow")](http://dlow.org/index.php?/project/tell-a-lie/) Die kleine Fotoserie [Tell a lie](http://dlow.org/index.php?/project/tell-a-lie/) von Herny Hadlow und Ed Cornish zeigt einfach und eindrucksvoll wie man gängige Photoshop-Techniken imitieren kann. So kann sich jeder ausradieren, färben und unscharf machen lassen. Ohne Photoshop. Sehr nett.

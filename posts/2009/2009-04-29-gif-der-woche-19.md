@@ -18,6 +18,4 @@ tags:
 short_url: "https://eay.li/eo"
 ---
 
-![](https://eay.cc/uploads/2009/icantdance.gif)
-
-[Embedded content](http://www.youtube.com/v/hGI2d31M7Ns&hl=de&fs=1)
+![](https://eay.cc/uploads/2009/icantdance.gif) \[youtube id="hGI2d31M7Ns"\]

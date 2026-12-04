@@ -21,6 +21,6 @@ Doch Obacht, die Autoren haben sich für den Kaufhauscop ganz was feines ausgeda
 
 Doch anstatt sich am "aus sich heraus gehen" der Figur zu erfreuen, herrschen beim Kaufhauscop zumeist nur die Gefühle des Fremdschämens und der Schadenfreude vor: Oh, ein unbeholfener Kerl robbt über den Fußboden! Oh, das Mädel ist sowas von out of his league! Oh, jetzt macht er bei einem Fresswettbewerb mit! Oh, jetzt erleidet er einen Zuckerschock! Oh, ist das alles langweilig...
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![1/5](https://eay.cc/uploads/pages/emdb/s_1.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=2\]
 
 PS: Ich weiß, der deutsche Verleih hat sich unsinnigerweise gegen die deutsche Sprache oder einen Bindestrich gewehrt und anstelle "Der Kaufhauscop" lieber "Der Kaufhaus Cop", also mit [Deppenleerzeichen](http://www.deppenleerzeichen.de/) ([via](http://www.cinekie.de/2009/04/07/im-kino-gesehen-der-kaufhaus-cop/)), gewählt; diese Schreibweise ist mir aber irgendwie zu blöd.

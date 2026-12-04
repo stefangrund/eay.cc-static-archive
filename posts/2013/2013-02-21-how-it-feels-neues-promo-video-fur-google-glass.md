@@ -1,5 +1,5 @@
 ---
-title: "\"How It Feels\", neues Promo-Video für Google Glass"
+title: "„How It Feels“, neues Promo-Video für Google Glass"
 date: "2013-02-21"
 published_at: "2013-02-20T22:06:26Z"
 id: "718"

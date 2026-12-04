@@ -30,4 +30,4 @@ geo_longitude: "6.682991"
 
 > \[Wie\] sehr mich dieses Drehbuch an Kane Parsons Interpretation der Backrooms erinnert, in denen die Realität bis zur Unkenntlichkeit prismatisch verfälscht wird. Die Einzelteile sind noch da, sie sind erkennbar, aber der Kontext geht verloren.
 
-[^1]: Den ich noch nicht gesehen habe, aber auf dessen _Home Video Release_ in der nächsten Woche, ich mich gespannt bin.
+[^1]: Den ich noch nicht gesehen habe, aber auf dessen _Home Video Release_ in der nächsten Woche, ich gespannt bin.

@@ -19,4 +19,4 @@ short_url: "https://eay.li/275"
 
 [Link →](http://dealbook.nytimes.com/2013/09/12/twitter-confidentially-submits-plans-for-i-p-o/?_r=1)
 
-> The company announced on Thursday â [in a tweet](https://twitter.com/twitter/status/378261932148416512) \[...\] â that it had filed paperwork with regulators to eventually sell shares in an initial public offering.
+> The company announced on Thursday — [in a tweet](https://twitter.com/twitter/status/378261932148416512) \[...\] — that it had filed paperwork with regulators to eventually sell shares in an initial public offering.

@@ -20,6 +20,6 @@ short_url: "https://eay.li/29a"
 
 [Link →](http://www.printsome.com/blog/2013/the-brand-colour-swap-graphic-design/)
 
-> Ever imagined taking a brand and swapping its colour scheme with one of it´s competitors? Imagine no more, graphic designer Paula RÃºpolo reveals all.
+> Ever imagined taking a brand and swapping its colour scheme with one of it´s competitors? Imagine no more, graphic designer Paula Rúpolo reveals all.
 
 ![](https://eay.cc/uploads/2013/logocolor.gif)

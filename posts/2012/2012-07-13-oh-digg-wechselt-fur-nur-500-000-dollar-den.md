@@ -20,4 +20,4 @@ short_url: "https://eay.li/1xb"
 
 [Link →](http://online.wsj.com/article/SB10001424052702304373804577523181002565776.html)
 
-Was für ein Wertverfall/Untergangâ¦
+Was für ein Wertverfall/Untergang…

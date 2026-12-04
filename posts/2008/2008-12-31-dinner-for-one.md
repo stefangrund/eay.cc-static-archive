@@ -23,6 +23,4 @@ short_url: "https://eay.li/75"
 
 Ich präferiere ja eher die Sylvesterpunch-Folge von [Ein Herz und eine Seele](http://de.wikipedia.org/wiki/Ein_Herz_und_eine_Seele), aber Miss Sophie ist natürlich auch nicht zu verachten. Zur Abwechslung dieses Jahr mal in der Lego-Version:
 
-[Embedded content](http://www.youtube.com/v/iZHwMVhJ81g&hl=de&fs=1)
-
- ([YouTube Direktlegodinner](http://de.youtube.com/watch?v=iZHwMVhJ81g), [via](http://www.stefan-niggemeier.de/blog/dinner-for-one/))
+\[youtube id="iZHwMVhJ81g"\] ([via](http://www.stefan-niggemeier.de/blog/dinner-for-one/))

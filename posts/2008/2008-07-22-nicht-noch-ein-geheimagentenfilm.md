@@ -22,7 +22,7 @@ Wer hier die 08/15-Agentenkomödie vermutet, hat nur zum Teil recht. Klar, viele
 
 Kurzum: hier wird mit der Gag-Schrotflinte ins Kinopublikum gefeuert, um es jedem einzelnen Recht zu machen. Das klappt natürlich nicht immer, aber eben manchmal. Und da Get Smart mich besser unterhalten hat als [erwartet](http://twitter.com/Eay/statuses/863554893), konnte ich zufrieden das Kino verlassen.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![2,5/5](https://eay.cc/uploads/pages/emdb/s_2-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=5\]
 
 [^1]: Es handelt sich hierbei übrigens um die Verfilmung der gleichnamigen [US-TV-Serie](http://en.wikipedia.org/wiki/Get_Smart) aus den 60ern, auf die ich hier wegen meiner (und eurer!) Unkenntnis nicht weiter eingehe.
 [^2]: Ja, mit diesem Halbsatz habe ich mir sehenden Auges jegliche Chance verbaut irgendwann mal Filmkritiken auf professioneller Ebene zu veröffentlichen. Spätestens.

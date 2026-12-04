@@ -19,4 +19,4 @@ content_copy:
 
 ![](https://eay.cc/uploads/2014/kneipenschluessel.jpg)
 
-Nach Jahren des "Du kannst mir ja einfach den Schlüssel geben, ich schließ dann zu" habe ich es endlich geschafft.
+Nach Jahren des „Du kannst mir ja einfach den Schlüssel geben, ich schließ dann zu“ habe ich es endlich geschafft.

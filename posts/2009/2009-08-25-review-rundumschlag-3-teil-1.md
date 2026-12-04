@@ -24,7 +24,7 @@ Dieser Tage habe ich ja bedingt durch mein Streetart-[Praktikum](https://eay.cc/
 
 (Dennoch fand ich die Botschaft ganz nett und mich würde mal interessieren, wie die Schwulenszene Brüno denn aufgenommen hat, falls da jemand mehr weiß...)
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![2/5](https://eay.cc/uploads/pages/emdb/s_2.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=4\]
 
 ### Selbst ist die Braut
 
@@ -34,6 +34,6 @@ Und genau das habe ich auch bei [Selbst ist die Braut](http://www.imdb.com/title
 
 Wenngleich die Ausgangssituation hier zwar eine willkommene Abwechslung darstellt, bleibt sie dem Schema F zu Konstruktionen einer romantischen Komödie treu, was hier aber nicht weiter stört, denn schließlich ist der Weg das Ziel. Und dieser ist hier mit allerlei witzigen Dialogen, Slapstick-Einlagen und vor allem der wunderbaren Hassliebe der Protagonisten gespickt, so dass nicht nur unsere Frauen ihren Spaß haben werden. Überraschend gut, hätte ich nicht nie gedacht!
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![3/5](https://eay.cc/uploads/pages/emdb/s_3.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=6\]
 
 Warum auch Kevin Smiths "Zack and Miri make a Porno" und Michael Manns "Public Enemies" nicht meine Erwartungen erfüllten, steht (morgen übermorgen jetzt) [im zweiten Teil dieses Rundumschlags](https://eay.cc/2009/review-rundumschlag-3-teil-2/).

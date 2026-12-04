@@ -1,10 +1,10 @@
 ---
-title: "Luke Skywalker, âwalking off alone âlike Clint Eastwood in the Spaghetti Westernsâ´"
+title: "Luke Skywalker, ‘walking off alone “like Clint Eastwood in the Spaghetti Westerns”’"
 date: "2010-08-18"
 published_at: "2010-08-18T14:20:35Z"
 id: "12987"
-slug: "luke-skywalker-%e2%80%98walking-off-alone-%e2%80%9clike-clint-eastwood-in-the-spaghetti-westerns%e2%80%9d%e2%80%99"
-permalink: "https://eay.cc/2010/luke-skywalker-%e2%80%98walking-off-alone-%e2%80%9clike-clint-eastwood-in-the-spaghetti-westerns%e2%80%9d%e2%80%99/"
+slug: "luke-skywalker-walking-off-alone-like-clint-eastwood-in-the-spaghetti-westerns"
+permalink: "https://eay.cc/2010/luke-skywalker-walking-off-alone-like-clint-eastwood-in-the-spaghetti-westerns/"
 author: "Stefan Grund"
 format: "standard"
 tags:

@@ -22,4 +22,4 @@ Und wenn man es doch versucht, dann sieht das so aus: In 150 Minuten prasseln de
 
 Es ist überspitzt gesagt so, als wolle man alle Greueltaten der Nazis in einem Kurzfilm unterbringen. Und dazu auch noch Popcorn verkaufen. Das Herausgreifen einer bestimmten Person oder eines bestimmten Ereignisses, wie, um bei dem Vergleich zu bleiben, es etwa bei [Der Untergang](http://www.amazon.de/exec/obidos/ASIN/B000BJ4EUC/eayznet-21) geschehen ist, wäre hier ratsam gewesen, wenngleich es natürlich dem Anspruch, den gesamten "Komplex" abzubilden, nicht gerecht geworden wäre. So werden Personen, Ereignisse und Motive hier leider nur skizziert - und der "Mythos RAF" durch freie Liebe und stimmige Actionszenen oftmals befeuert.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![3/5](https://eay.cc/uploads/2008/bmkomplex_rating.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** ![3 von 5 RAF-Sternen](https://eay.cc/wordpress/uploads/2008/09/eichinger-raf-sterne.png)

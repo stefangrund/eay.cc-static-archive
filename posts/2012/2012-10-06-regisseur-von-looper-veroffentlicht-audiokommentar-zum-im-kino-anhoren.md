@@ -18,4 +18,4 @@ short_url: "https://eay.li/1z9"
 
 [Link →](http://loopermovie.tumblr.com/post/32950683762/our-in-theater-commentary-track-is-up-i-recorded)
 
-Ein cleverer Schachzug um Fans ein weiteres Mal ins Kino zu bekommen. Würde ich gerne bei viel mehr Filmen sehenâ¦ äh, hören.
+Ein cleverer Schachzug um Fans ein weiteres Mal ins Kino zu bekommen. Würde ich gerne bei viel mehr Filmen sehen… äh, hören.

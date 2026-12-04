@@ -13,6 +13,7 @@ tags:
   - "blogging"
   - "changelog"
   - "in eigener sache"
+  - "kirby cms"
   - "wordpress"
 short_url: "https://eay.li/3uk"
 content_copy:

@@ -10,7 +10,9 @@ format: "link"
 categories:
   - "08/15"
 tags:
+  - "digitales diorama"
   - "künstliche intelligenz"
+  - "landkarte"
   - "new work"
   - "pixelart"
   - "technologie"

@@ -24,4 +24,4 @@ Es ist mir wirklich ein Rätsel wie Til Schweiger, dessen schauspielerisches Pot
 
 (Dabei kann er's doch eigentlich [besser](http://eay.cc/blog/2006/11/wo_ist_dieser_b.shtml), der Til.)
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![0,5/5](https://eay.cc/uploads/pages/emdb/s_0-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=1\]

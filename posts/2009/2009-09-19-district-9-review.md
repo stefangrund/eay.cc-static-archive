@@ -27,7 +27,7 @@ Nichtsdestotrotz ist natürlich auch District 9 ein spektakulärer Actionknaller
 
 Kurzum: District 9 ist genau der Science-Fiction-Film (mit Action-Anspruch), den ich mir jedes Mal wünsche, wenn das Licht im Kinosaal ausgeht - und den ich vor District 9 bisher nur ein einziges Mal bekommen habe: 1999 mit [The Matrix](http://www.amazon.de/exec/obidos/ASIN/B00004RYTJ/eayznet-21).
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![5/5](https://eay.cc/uploads/pages/emdb/s_5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=10\]
 
 [^1]: Ich bin es zwar leid, jedes Review mit einer Entschuldigung zu beginnen, aber was soll ich tun? Zur Zeit bin ich nun mal voll ausgelastet, da bleibt mir nur der Urlaub um was ordentliches zu schreiben. In diesem Sinne: erneut fettes Sorry, für die überaus späte Veröffentlichung dieses Reviews.
 [^2]: Manch einer muste sogar mit einem Platz auf der Treppe vorliebnehmen...

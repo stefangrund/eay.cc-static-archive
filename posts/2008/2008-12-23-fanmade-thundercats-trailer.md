@@ -25,6 +25,4 @@ Bereits [vor 1 ½ Jahren](https://eay.cc/2007/thundercats-the-movie/) haben wir 
 
 All das klingt nicht wirklich gut, dachte sich wohl auch Thundercats-Fan und Video-Jongleur [WormyTV](http://wormytv.blogspot.com/) und hat die letzten 1 ½ Jahre kurzerhand damit verbracht, seine eigene Vision einer möglichen Realverfilmung umzusetzen. In qualitativ absolut hochwertiger Trailerform zeigt er uns hier, wie das aussehen könnte, wenn u.a. Brad Pitt, Vin Diesel und Hugh Jackman in einem Thundercats-Film mitwirken würden. Und das sieht wirklich gut aus! Auch wenn Brad Pitt als Lion-O einfach zu gut (& trashig) ist, um wahr zu sein...
 
-[Embedded content](http://www.youtube.com/v/fb50GMmY5nk&hl=en&fs=1)
-
- ([YouTube Direktcats](http://www.youtube.com/watch?v=fb50GMmY5nk); [thx, Asphar](http://so-war-das-damals.de/2008/12/22/trailer-thundercats-the-movie/))
+\[youtube id="fb50GMmY5nk"\] ([thx, Asphar](http://so-war-das-damals.de/2008/12/22/trailer-thundercats-the-movie/))

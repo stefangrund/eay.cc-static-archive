@@ -22,4 +22,4 @@ Doch alle paar Jahre schickt das von Robotern gesteuerte Menschen-Raumschiff ein
 
 Denn der Film hat - was zumindest ich nicht wusste, da ich Spoiler-Reviews bisher vermieden hab - noch mehr als WALL-Es und EVEs Romanze auf der Erde zu bieten. Ja, im Verlauf des Films wird klar, dass Pixar hier einen neuen [E.T.](http://www.amazon.de/exec/obidos/ASIN/B00006HCK5/eayznet-21) für eine neue Generation geschaffen hat. WALL-E ist lustig und spannend, traurig und schön. Und das sage ich als jemand, der [nicht](https://eay.cc/2007/computerrattenkochfilm/) jedes Jahr dem Pixar-Hype erliegt. Ansehen!
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![4,5/5](https://eay.cc/uploads/pages/emdb/s_4-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=9\]

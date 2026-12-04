@@ -22,7 +22,7 @@ Nach den [Most Pirated Movies of 2010](https://eay.cc/2010/the-most-pirated-movi
 
 Überraschend allerdings, dass [The Walking Dead](https://eay.cc/tag/the-walking-dead/) [^2] es nicht in die Top 10 geschafft hat. Das dürfte allerdings an der Ministaffel, der daraus resultierenden kurzen Laufzeit (November bis Dezember) und - aufpassen, verehrte US-Networks und Sender auf der weiten Welt - der zügigen internationalen Ausstrahlung liegen. Denn wenn eine derartige Topserie bereits eine Woche nach dem US-Airdate schon im hiesigen (Pay-)TV läuft, wird so manch einer darauf verzichten, sich die Mühe zu machen seinen BitTorrent-Client überhaupt zu starten...
 
-| **Rang** | **Serie** | **Downloads** | **Ã US-Zuschauer pro Folge (laut Nielsen)** |
+| **Rang** | **Serie** | **Downloads** | **Ø US-Zuschauer pro Folge (laut Nielsen)** |
 | --- | --- | --- | --- |
 | **1** | [Lost](http://en.wikipedia.org/wiki/Lost_%28TV_series%29) | 5.940.000 | 13.570.000 |
 | **2** | [Heroes](http://en.wikipedia.org/wiki/Heroes_%28TV_series%29) | 5.480.000 | 5.300.000 |

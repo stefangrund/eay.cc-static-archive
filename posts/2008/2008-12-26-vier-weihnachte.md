@@ -24,4 +24,4 @@ Alles bis hierher beschriebene ist ziemlich unterhaltsam, selten zu platt und du
 
 Es ist zwar schade, dass Mein Schatz und der Rest das allseits bekannte Muster tausender anderer Romantic Comedies aufgreift, aber verwundern tut es leider nicht. Damit ist zu rechnen und das fordert das (weibliche) Publikum ja auch. Dennoch: andere Familien haben auch einen Hau weg - sehr beruhigend vor dem alljährliche Weihnachtstreffen in der eigenen Sippe. In diesem Sinne:
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![3/5](https://eay.cc/uploads/pages/emdb/s_3.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=6\]

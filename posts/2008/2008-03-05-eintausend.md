@@ -38,7 +38,7 @@ Nachdem der suchwütige Mitmensch, dem meine StudiZurschaustellung offensichtlic
 
 > Und es heißt **eayz**!
 
-**Könntest Du âblogsüchtigâ sein oder werden?** So eine blödsinnige Frage! Klar, ich schreibe äußerst gerne ins Internet und ja, ich lese auch viele Blogs. Aber: Könntest du "TV-Serien-süchtig" sein? "Buchsüchtig" sein? "Kinosüchtig"? "Heroinsüchtig"? "[Teeniefilmsüchtig](http://twitter.com/Limpi/statuses/766115372)"? Blogs sind nur eine Publikationsform unter vielen. Wenn überhaupt, dann sollte von Medien- oder Informationssucht die Rede sein und die Frage danach möchte ich nun wirklich nicht beantworten.
+**Könntest Du “blogsüchtig” sein oder werden?** So eine blödsinnige Frage! Klar, ich schreibe äußerst gerne ins Internet und ja, ich lese auch viele Blogs. Aber: Könntest du "TV-Serien-süchtig" sein? "Buchsüchtig" sein? "Kinosüchtig"? "Heroinsüchtig"? "[Teeniefilmsüchtig](http://twitter.com/Limpi/statuses/766115372)"? Blogs sind nur eine Publikationsform unter vielen. Wenn überhaupt, dann sollte von Medien- oder Informationssucht die Rede sein und die Frage danach möchte ich nun wirklich nicht beantworten.
 
 **Zwei gute und zwei schlechte Seiten am Bloggen?** (+) Es macht Spaß und schützt das Immunsystem vor Langeweile. (+) Man lernt immer wieder was neues (was aber im popkulturellen Bereich, den dieses Blog abdeckt, eher in die Kategorie "unnützes Wissen" fällt). (-) Das Recherchieren, Schreiben und Betreiben nimmt viel Zeit in Anspruch, die man auch - ungleich produktiver! - vor dem Fernseher hätte verbringen können. (-) Ständig schwebt das Damoklesschwert der Abmahnung über einem.
 

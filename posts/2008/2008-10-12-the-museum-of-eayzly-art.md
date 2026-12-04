@@ -9,6 +9,7 @@ author: "Stefan Grund"
 format: "standard"
 categories:
   - "08/15"
+  - "English"
 tags:
   - "best of"
   - "eayzlies"

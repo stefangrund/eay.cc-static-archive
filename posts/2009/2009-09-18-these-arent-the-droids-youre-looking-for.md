@@ -18,4 +18,4 @@ tags:
 short_url: "https://eay.li/p1"
 ---
 
-![](https://eay.cc/uploads/2009/droidsshirt.jpg) Und wo wir gerade bei den [Arbeiten von Chris McVeigh](https://eay.cc/2009/star-wars-chipmunks/) sind: für dieses großartige "These aren't the droids you're looking for..."-Shirt mit maskierten Droiden ist der Mann ebenfalls verantwortlich. Für mächtige 23â¬ [hier zu erstehen](http://www.redbubble.com/people/powerpig/t-shirts/3569641-14-not-the-droids). (Foto von [hier](http://www.flickr.com/photos/powerpig/3875069044/).)
+![](https://eay.cc/uploads/2009/droidsshirt.jpg) Und wo wir gerade bei den [Arbeiten von Chris McVeigh](https://eay.cc/2009/star-wars-chipmunks/) sind: für dieses großartige "These aren't the droids you're looking for..."-Shirt mit maskierten Droiden ist der Mann ebenfalls verantwortlich. Für mächtige 23€ [hier zu erstehen](http://www.redbubble.com/people/powerpig/t-shirts/3569641-14-not-the-droids). (Foto von [hier](http://www.flickr.com/photos/powerpig/3875069044/).)

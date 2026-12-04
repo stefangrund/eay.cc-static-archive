@@ -22,7 +22,7 @@ Der unkundige Zuschauer kann das schließlich nicht beurteilen, wird er in der H
 
 Bei »[All Is Lost](http://www.imdb.com/title/tt2017038/)« habe ich mich über weite Strecken gelangweilt [^2]: Weil keine Ahnung, was dieser alte Mann da macht. Und da ich ihn nicht kennenlernen durfte, war mir sein Schicksal auch egal – was durch das nicht vorhandene Schauspiel von Redford noch verstärkt wurde. Der glänzt nämlich einfach nur durch sein Alter. Hinzu kommt, dass fast schon Running-Gag-artig Katastrophe an Katastrophe gereiht wird, was nicht unbedingt die Glaubwürdigkeit oder Abwechslung der Handlung stärkt. Dass die Musik aus Hälfte Zwei dann auch noch dem Wellnessbereich eures Vertrauens entliehen zu sein scheint, macht schließlich auch keinen Unterschied mehr. Immerhin konnte man so entspannt – zwar gelangweilt, aber entspannt – das Kino verlassen.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![1,5/5](https://eay.cc/uploads/pages/emdb/s_1-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=3\]
 
 **Update, 24.02.2014:** Ein ehemaliger Kapitän [zählt bei Zeit.de auf](http://mobil.zeit.de/kultur/film/2014-02/leserkritik-all-is-lost), was Segel- und Schifffahrtstechnisch alles nicht mit dem Film stimmt. Soviel dazu. (Danke an meine bessere Hälfte für den Hinweis hierauf.)
 

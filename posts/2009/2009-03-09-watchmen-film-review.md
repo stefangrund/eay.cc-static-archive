@@ -24,4 +24,4 @@ Doch wenn man von all diesen Kritikpunkten und der unsäglich überproportionale
 
 Allerdings ist der Hauptgrund, weshalb ich den Film letztendlich mochte, ein anderer: Der im Comic vom Schurken nach der Offenlegung seines Plans geäußerte Satz _"Ich bin kein billiger B-Film-Schurke"_ wird auf der Leinwand zu _"Ich bin kein billiger Comic-Schurke"_, und weist gekonnt daraufhin, womit wir es hier eigentlich zu tun haben: einem Film in der Tradition alter B-Movies. Samt unnötiger Brutalität, übertriebener Splatter-Effekte, einem grotesken Soundtrack, Männern in Strumpfhosen und einem schlecht animierten, blauen Nackedei.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![4/5](https://eay.cc/uploads/pages/emdb/s_4.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=8\]

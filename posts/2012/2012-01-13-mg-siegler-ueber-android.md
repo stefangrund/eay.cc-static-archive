@@ -17,6 +17,6 @@ tags:
 short_url: "https://eay.li/1es"
 ---
 
-> I hate Android for the same reason that Severus Snape hates Harry Potter â the very sight reminds me of something so beautiful, that was taken. Except it's worse. It's as if Harry Potter has grown up to become Voldemort.
+> I hate Android for the same reason that Severus Snape hates Harry Potter — the very sight reminds me of something so beautiful, that was taken. Except it's worse. It's as if Harry Potter has grown up to become Voldemort.
 
 [Why MG Siegler hates Android](http://parislemon.com/post/15604811641/why-i-hate-android) (via [Quote.fm](http://quote.fm/parislemon.com/9286))

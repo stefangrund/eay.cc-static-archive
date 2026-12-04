@@ -6,7 +6,7 @@ id: "38010"
 slug: "grund-zur-freude"
 permalink: "https://eay.cc/2022/grund-zur-freude/"
 author: "Stefan Grund"
-format: "standard"
+format: "image"
 categories:
   - "08/15"
 tags:

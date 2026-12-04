@@ -24,6 +24,6 @@ In Bolt geht's um den gleichnamigen kleinen Hund Bolt, der wiederum Star der Fer
 
 Es ist schon verwunderlich, dass diese Big-Brother-Thematik und die Kritik an diesen Reality-Formaten Einzug ins Familienkino findet, daher aber umso begrüßenswerter. Die Kleinen wird's nicht stören, die großen haben ihren Spaß, denn der kleine Bolt kann sich ganz genau zwischen [Truman Burbank](http://www.imdb.com/title/tt0120382/) und [Buzz Lightyear](http://www.imdb.com/title/tt0114709/) einreihen, die ja beide ebenfalls nicht wissen wie ihnen geschieht. Allein dieser Ansatz würde Bolt zu einem der sehenswerteren Animationsfilme mit sprechenden Tieren machen. Jedoch ist der Film auch noch über alle Altersgrenzen hinweg zutiefst amüsant (die Tauben! Ich habe geheult vor lachen...), eine wirklich nette Superhelden-Hommage und weiß zu allem Überfluss die Pixar-Fans durch zahlreiche Verweise auf deren Werke zu unterhalten (immerhin haben die Verantwortlichen zuvor dort ihren Lebensunterhalt bestritten). Da sieht man dann auch schon mal über die schwächere zweite Hälfte und die Disney-typische Gesangseinlage hinweg.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![3,5/5](https://eay.cc/uploads/pages/emdb/s_3-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=7\]
 
 PS: Ich habe leider nicht die 3D-Version von Bolt gesehen, sondern nur die klassisch zweidimensionale. Die 3D-Variante lief hier nur zu studentenunfreundlichsten Uhrzeiten...

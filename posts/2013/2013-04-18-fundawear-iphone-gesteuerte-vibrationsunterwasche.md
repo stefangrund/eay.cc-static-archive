@@ -19,4 +19,4 @@ short_url: "https://eay.li/22c"
 
 [Link →](http://laughingsquid.com/fundawear-iphone-controlled-vibrating-underwear-by-durex/)
 
-»[Teledildonics](http://en.wikipedia.org/wiki/Teledildonics)«, finally.
+»[Teledildonics](http://en.wikipedia.org/wiki/Teledildonics)«, finally.

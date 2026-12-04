@@ -17,7 +17,7 @@ tags:
 short_url: "https://eay.li/7x"
 ---
 
-![](https://eay.cc/uploads/2008/robotchickenstarwars2.jpg "Â© Eigentum des Studios/Vertriebes")
+![](https://eay.cc/uploads/2008/robotchickenstarwars2.jpg "© Eigentum des Studios/Vertriebes")
 
 > Not long ago in galaxy not far enough away...
 

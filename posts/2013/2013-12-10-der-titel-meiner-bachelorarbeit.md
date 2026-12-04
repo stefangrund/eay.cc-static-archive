@@ -17,4 +17,4 @@ tags:
 short_url: "https://eay.li/2am"
 ---
 
-Der Titel meiner Bachelorarbeit steht übrigens fest: »Implementierung einer personenbezogenen Programmierschnittstelle ("Personal API") zur Abbildung des digitalen Ichs im Social Web«
+Der Titel meiner Bachelorarbeit steht übrigens fest: »Implementierung einer personenbezogenen Programmierschnittstelle („Personal API“) zur Abbildung des digitalen Ichs im Social Web«

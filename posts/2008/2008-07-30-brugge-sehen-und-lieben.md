@@ -27,4 +27,4 @@ Ja, mit "Brügge sehen... und sterben?", seinem ersten Langfilm, hat Oscarpreist
 
 Und jetzt fahr ich nach Brügge!
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![4/5](https://eay.cc/uploads/pages/emdb/s_4.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=8\]

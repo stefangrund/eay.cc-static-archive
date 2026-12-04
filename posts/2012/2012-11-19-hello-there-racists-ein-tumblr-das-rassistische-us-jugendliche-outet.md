@@ -1,5 +1,5 @@
 ---
-title: "\"Hello there, Racists\", ein Tumblr, das rassistische US-Jugendliche outet"
+title: "„Hello there, Racists“, ein Tumblr, das rassistische US-Jugendliche outet"
 date: "2012-11-19"
 published_at: "2012-11-18T22:03:23Z"
 id: "22785"

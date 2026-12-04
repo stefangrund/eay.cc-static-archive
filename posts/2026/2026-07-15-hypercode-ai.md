@@ -9,6 +9,7 @@ author: "Stefan Grund"
 format: "aside"
 categories:
   - "08/15"
+  - "Hypercode"
 tags:
   - "hypercode"
   - "künstliche intelligenz"

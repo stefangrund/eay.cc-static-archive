@@ -19,9 +19,9 @@ short_url: "https://eay.li/278"
 
 [Link →](http://www.newyorker.com/online/blogs/elements/2013/09/the-twitter-of-tomorrow.html)
 
-Matt Buchanan beschreibt beim New Yorker, wie und warum Twitter sich demnächst in Vorbereitung des [geplanten Börsengangs](https://eay.cc/2013/twitter-meldet-boersengang-an/) radikal verändern wird. Der Fokus soll dann vor allem auf Mobile-Apps liegen und die âeverything looks the sameâ-Strategie dabei erfreulicherweise geändert werden:
+Matt Buchanan beschreibt beim New Yorker, wie und warum Twitter sich demnächst in Vorbereitung des [geplanten Börsengangs](https://eay.cc/2013/twitter-meldet-boersengang-an/) radikal verändern wird. Der Fokus soll dann vor allem auf Mobile-Apps liegen und die „everything looks the same“-Strategie dabei erfreulicherweise geändert werden:
 
-> A couple of years ago, Twitter employeesâincluding Jack Dorseyâfrequently invoked âconsistency.â In other words, Twitter wanted its iPhone app to look and work like its Android app. But now the company has come around to the idea that its apps should be custom designed for each and every platform, in order to take as much advantage as possible of what each one has to offer.
+> A couple of years ago, Twitter employees—including Jack Dorsey—frequently invoked “consistency.” In other words, Twitter wanted its iPhone app to look and work like its Android app. But now the company has come around to the idea that its apps should be custom designed for each and every platform, in order to take as much advantage as possible of what each one has to offer.
 
 Die gute Nachricht: In Folge des iOS 7-Relaunchs werden also die offiziellen iPhone- und iPad-Apps endlich überarbeitet, selbst das verhasste Discover-Tab soll verschwinden.
 

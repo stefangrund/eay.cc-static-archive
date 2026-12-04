@@ -25,4 +25,4 @@ Doch der Bogen ist überspannt: The Clone Wars ist ein unsägliches Stück Schei
 
 Nein, Freunde, das hat nichts mehr mit Star Wars zu tun... Traurig, aber wahr.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![0,5/5](https://eay.cc/uploads/pages/emdb/s_0-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=1\]

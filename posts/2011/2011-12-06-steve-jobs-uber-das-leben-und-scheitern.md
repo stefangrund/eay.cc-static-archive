@@ -24,6 +24,6 @@ Die Monetarisierung von [Steve Jobs](https://eay.cc/tag/steve-jobs/)' digitalen 
 
 \[youtube id="kYfNvmF0Bqw"\]
 
-> Most people never pick up the phone, most people never ask. And that´s what separates, sometimes, the people that do things from the people that just dream about them. You gotta act. And you gotta be willing to failâ¦ if you´re afraid of failing, you won´t get very far.
+> Most people never pick up the phone, most people never ask. And that´s what separates, sometimes, the people that do things from the people that just dream about them. You gotta act. And you gotta be willing to fail… if you´re afraid of failing, you won´t get very far.
 
 (via [Brain Picking](http://www.brainpickings.org/index.php/2011/12/02/steve-jobs-1995-life-failure/) and [swissmiss](http://www.swiss-miss.com/2011/12/wise-words-by-steve-jobs.html))

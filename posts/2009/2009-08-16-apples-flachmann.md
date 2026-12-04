@@ -27,7 +27,7 @@ Jedenfalls werden auch wieder allerhand Produktfotos zusammengeshoppt [^2], die 
 
 ![](https://eay.cc/uploads/2009/appletablet.jpg)
 
-Ich für meinen Teil würde hier zugreifen, weil ich einfach jedes überteuerte Apple-Produkt kaufe weil ich - [Instapaper](http://www.instapaper.com/) sei dank - praktisch alle mich interessierenden Online-Artikel auf dem iPhone lese und ein Kindle mit Extras und Apfellogo eine wahre Wohltat wäre. Ich sag nur: Comics! Und natürlich wäre ich auch nicht abgeneigt mit der Power eines MacBooks, aber ohne störende Tastatur von der Couch aus im Web zu surfen oder Abends im Bett noch eine Folge [30 Rock](http://de.wikipedia.org/wiki/30_Rock) anzusehen, wie ich es dieser Tage mit dem iPhone mache. Preislich läge die Schmerzgrenze Wunschvorstellung bei etwa 600â¬. Eventuell aber auch mehr, wenn dem Tablet tatsächlich ein United Nations-Mousepad beiliegt.
+Ich für meinen Teil würde hier zugreifen, weil ich einfach jedes überteuerte Apple-Produkt kaufe weil ich - [Instapaper](http://www.instapaper.com/) sei dank - praktisch alle mich interessierenden Online-Artikel auf dem iPhone lese und ein Kindle mit Extras und Apfellogo eine wahre Wohltat wäre. Ich sag nur: Comics! Und natürlich wäre ich auch nicht abgeneigt mit der Power eines MacBooks, aber ohne störende Tastatur von der Couch aus im Web zu surfen oder Abends im Bett noch eine Folge [30 Rock](http://de.wikipedia.org/wiki/30_Rock) anzusehen, wie ich es dieser Tage mit dem iPhone mache. Preislich läge die Schmerzgrenze Wunschvorstellung bei etwa 600€. Eventuell aber auch mehr, wenn dem Tablet tatsächlich ein United Nations-Mousepad beiliegt.
 
 Jetzt bist du dran, Steve.
 

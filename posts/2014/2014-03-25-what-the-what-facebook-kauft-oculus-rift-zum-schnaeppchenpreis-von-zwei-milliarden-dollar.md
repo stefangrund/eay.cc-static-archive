@@ -21,6 +21,6 @@ short_url: "https://eay.li/2e4"
 
 [Link →](http://newsroom.fb.com/news/2014/03/facebook-to-acquire-oculus/)
 
-> "Mobile is the platform of today, and now we´re also getting ready for the platforms of tomorrow,â said Facebook founder and CEO, Mark Zuckerberg. âOculus has the chance to create the most social platform ever, and change the way we work, play and communicate."
+> "Mobile is the platform of today, and now we´re also getting ready for the platforms of tomorrow,” said Facebook founder and CEO, Mark Zuckerberg. “Oculus has the chance to create the most social platform ever, and change the way we work, play and communicate."
 
 Die Info darf hier natürlich nicht fehlen, sonst glaubt ihr nachher noch, Facebooks Einkaufstour wäre bereits beendet und Zuckerberg hätte noch alle virtuellen Tassen im realen Schrank.

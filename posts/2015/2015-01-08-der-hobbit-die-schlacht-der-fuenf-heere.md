@@ -16,7 +16,7 @@ tags:
 short_url: "https://eay.li/2m8"
 ---
 
-![](https://eay.cc/uploads/movies/thehobbit3_2014.jpg)Bekanntlich kann ich mit dem "Herr der Ringeâ-Kosmos nicht allzu viel anfangen. Dennoch fiel [mein Urteil zum ersten Hobbit](https://eay.cc/2013/review-rundumschlag-17/) gut, [zum zweiten](https://eay.cc/2013/review-rundumschlag-dezember-2013/#derhobbit2) sogar noch besser aus. Anscheinend nur, um mit der Schlacht der fünf Heere wieder auf den Boden der Fantasy-Realität zurückgeholt zu werden, denn vom dritten und letzten Teil von [Peter Jackson](http://www.imdb.com/name/nm0001392/)s Filmadaption von J.R.R. Tolkiens kleinem Hobbit war ich alles andere als angetan.
+![](https://eay.cc/uploads/movies/thehobbit3_2014.jpg)Bekanntlich kann ich mit dem "Herr der Ringe”-Kosmos nicht allzu viel anfangen. Dennoch fiel [mein Urteil zum ersten Hobbit](https://eay.cc/2013/review-rundumschlag-17/) gut, [zum zweiten](https://eay.cc/2013/review-rundumschlag-dezember-2013/#derhobbit2) sogar noch besser aus. Anscheinend nur, um mit der Schlacht der fünf Heere wieder auf den Boden der Fantasy-Realität zurückgeholt zu werden, denn vom dritten und letzten Teil von [Peter Jackson](http://www.imdb.com/name/nm0001392/)s Filmadaption von J.R.R. Tolkiens kleinem Hobbit war ich alles andere als angetan.
 
 Das fängt gleich zu Beginn des 144 Minuten langen Finales an: Smaug, der mächtige, böse Drache, auf den wir letztes Jahr 161 Minuten hinfiebern mussten, erweist sich jetzt in den gefühlten ersten fünf Minuten als doch gar nicht so mächtig und segnet auch gleich das Zeitliche. Es folgt das Vorspiel des Showdowns in typischer HdR-Manier, um dann in der chaotischsten und am schlechtesten inszenierten Schlacht der Filmgeschichte zu enden.
 
@@ -26,4 +26,4 @@ Was mich aber richtig genervt und erschrocken hat: Dass die blutrünstige Schlac
 
 Die Disneyfizierung des Kriegs. In ultrarealistischer Bildrate. Na bravo.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![1,5/5](https://eay.cc/uploads/pages/emdb/s_1-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=3\]

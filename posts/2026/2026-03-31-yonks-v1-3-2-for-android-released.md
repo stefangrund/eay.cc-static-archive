@@ -9,6 +9,7 @@ author: "Stefan Grund"
 format: "aside"
 categories:
   - "08/15"
+  - "English"
   - "Yonks"
 tags:
   - "apps"

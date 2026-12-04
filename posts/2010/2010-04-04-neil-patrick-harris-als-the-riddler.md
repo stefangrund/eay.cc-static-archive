@@ -22,7 +22,7 @@ tags:
 short_url: "https://eay.li/o"
 ---
 
-[The Dark Knight](https://eay.cc/tag/the-dark-knight/) wird zurückkehren, soviel ist - Box Office sei dank! - sicher. Doch wer wird Batman dieses Mal das Leben schwer machen? Die Gerüchteküche und Gary Oldman (âMaybe we don´t need the Joker. Because we´ll have The Riddler.â) setzen auf den Riddler und die Fanartists sowieso ([vgl. dieses Poster](https://eay.cc/2008/the-dark-knight-returns/) von vor 1½ Jahren). Nun hat sich erneut jemand an ein Poster gewagt und den Riddler auch kurzerhand idealbesetzt: mit Neil Patrick Harris.
+[The Dark Knight](https://eay.cc/tag/the-dark-knight/) wird zurückkehren, soviel ist - Box Office sei dank! - sicher. Doch wer wird Batman dieses Mal das Leben schwer machen? Die Gerüchteküche und Gary Oldman (“Maybe we don´t need the Joker. Because we´ll have The Riddler.”) setzen auf den Riddler und die Fanartists sowieso ([vgl. dieses Poster](https://eay.cc/2008/the-dark-knight-returns/) von vor 1½ Jahren). Nun hat sich erneut jemand an ein Poster gewagt und den Riddler auch kurzerhand idealbesetzt: mit Neil Patrick Harris.
 
 ![](https://eay.cc/uploads/2010/nphriddler.jpg)
 

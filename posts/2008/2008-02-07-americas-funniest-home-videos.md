@@ -7,6 +7,8 @@ slug: "americas-funniest-home-videos"
 permalink: "https://eay.cc/2008/americas-funniest-home-videos/"
 author: "Stefan Grund"
 format: "standard"
+categories:
+  - "08/15"
 tags:
   - "cloverfield"
   - "filme"

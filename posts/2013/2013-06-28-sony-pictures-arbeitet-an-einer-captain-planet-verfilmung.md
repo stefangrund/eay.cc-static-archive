@@ -1,5 +1,5 @@
 ---
-title: "Sony Pictures arbeitet an einer »Captain Planet«-Verfilmung"
+title: "Sony Pictures arbeitet an einer »Captain Planet«-Verfilmung"
 date: "2013-06-28"
 published_at: "2013-06-28T07:33:46Z"
 id: "23530"

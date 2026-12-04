@@ -22,6 +22,4 @@ short_url: "https://eay.li/fi"
 
 Wenn ich es nicht besser gewusst hätte, ich wäre fast drauf reingefallen. Da hat jemand den Charme der 80er-Jahre-Cartoons ganz genau eingefangen & auf die [Watchmen](https://eay.cc/tag/watchmen/) übertragen. Großartig und fast schon schade, dass es nie soweit gekommen ist!
 
-[Embedded content](http://www.youtube.com/v/YDDHHrt6l4w&hl=de&fs=1)
-
- ([YouTube Direktcartoon](http://www.youtube.com/watch?v=YDDHHrt6l4w))
+\[youtube id="YDDHHrt6l4w"\]

@@ -37,7 +37,7 @@ Wie schon [im letzten Jahr](https://eay.cc/2010/the-most-pirated-movies-of-2010/
 
 Beim Fernsehen beweist die raubkopierende Zunft dann aber etwas mehr Geschmack: Auf »Dexter« folgen da schon die üblichen Verdächtigen, wobei hier vor allem der Fall »Game of Thrones« interessant ist: Mehr Downloads als US-Zuschauer, ein Umstand, der neben HBOs Paywall vor allem der internationalen Verfügbarkeit geschuldet sein dürfte. Denn während die Houses, HIMYMs und TBBTs mittlerweile recht zügig ihren Weg z.B. ins hiesige Abendprogramm finden und selbst »The Walking Dead« nur mit einer Woche Verspätung in etlichen Ländern der Welt ausgestrahlt wird, zeigt sich doch, dass einem beim Festhalten an alten Verbreitungstraditionen potentiell bezahlende Rezipienten [^3] einmal mehr durch die Lappen gehen.
 
-| **Rang** | **Serie** | **Downloads** | **Ã US-Zuschauer pro Folge (laut Nielsen)** |
+| **Rang** | **Serie** | **Downloads** | **Ø US-Zuschauer pro Folge (laut Nielsen)** |
 | --- | --- | --- | --- |
 | **1** | [Dexter](http://en.wikipedia.org/wiki/Dexter_(TV_series)) | 3.620.000 | 2.190.000 |
 | **2** | [Game of Thrones](http://en.wikipedia.org/wiki/Game_of_Thrones_(TV_series)) | 3.400.000 | 3.040.000 |

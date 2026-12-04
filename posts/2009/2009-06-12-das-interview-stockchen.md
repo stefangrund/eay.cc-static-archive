@@ -65,7 +65,7 @@ short_url: "https://eay.li/8v"
 
 **25\. Welche Tintenfarbe hat dein Lieblingsstift?** Königsblau.
 
-**26\. Was würdest du mit 5000â¬ machen?** Verbrennen. [Hier](http://store.apple.com/de).
+**26\. Was würdest du mit 5000€ machen?** Verbrennen. [Hier](http://store.apple.com/de).
 
 **27\. Würdest du etwas in deiner Vergangenheit ändern, wenn du die Macht und Möglichkeit hättest?** Nope. Wenn ich aber was verändern würde, dann dass Robert Zemeckis [Back to the Future Part III](http://www.imdb.com/title/tt0099088/) fertigstellt.
 

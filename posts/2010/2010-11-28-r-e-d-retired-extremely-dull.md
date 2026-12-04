@@ -30,6 +30,6 @@ Das klingt eigentlich recht solide, ist es aber nicht. Tötungsmaschine Moses is
 
 Es stellt sich also die Frage, warum man hier überhaupt die Comic-Lizenz eingekauft hat, anstatt sein eigenes Ding zu machen. Denn alles, was hier zu sehen ist, ist besser als im Print-Pendant. Besonders der im Comic gänzlich abhandene Humor, sorgt hier für gute, leicht überdurchschnittliche Unterhaltung, so dass man sich wünschen würde, ein weiteres Mal in die Welt von Frank Moses und vor allem dem von Malkovich paranoid-genial dargestellten Marvin zurückzukehren.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![3/5](https://eay.cc/uploads/pages/emdb/s_3.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=6\]
 
 PS: Und jetzt wisst ihr auch, dass sich die Headline natürlich auf's Comic bezieht.

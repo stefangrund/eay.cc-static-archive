@@ -21,7 +21,7 @@ Bleiben wir [nochmal](https://eay.cc/2008/joker-kubrick-bearbrick/) bei The Dark
 
 > [So war das damals:](http://so-war-das-damals.de/2008/07/26/von-fledermausen-und-zweikopfigen-hunden/) Der neue Batman braucht ein bisschen um richtig in Fahrt zu kommen, aber dafür kommt er dann auch _richtig_ in Fahrt.
 
-> [Wortvogel:](http://wortvogel.de/?p=1555) Nachdem Nolan \[mit Batman Begins\] bewiesen hat, dass er Batman erfolgreich führen kann, hat er diesmal wirkliche alle Rücksicht fahren lassen, und einen düsteren Actionthriller geschaffen, der auch den Titel âChristopher Nolan´s Batmanâ verdient hätte.
+> [Wortvogel:](http://wortvogel.de/?p=1555) Nachdem Nolan \[mit Batman Begins\] bewiesen hat, dass er Batman erfolgreich führen kann, hat er diesmal wirkliche alle Rücksicht fahren lassen, und einen düsteren Actionthriller geschaffen, der auch den Titel “Christopher Nolan´s Batman” verdient hätte.
 
 > [i:rrhoblog:](http://i.rrhoblog.de/2008/07/29/the-dark-knight/) Heath Ledgers Joker ist einer der intensivsten, verstörendsten Bösewichter des Kinos. \[...\] Mit jeder Geste, jedem Zucken seines Gesichts und seiner Zunge, jedem Wort das er sagt, füllt er seine Figur mit jener Gier nach Vernichtung und Chaos aus, die ihm Story und Drehbuch in den Mund legen.
 

@@ -32,7 +32,7 @@ Kurzum: ein geniales Buch und ein fabelhaft inszenierter Film, der uns hier und 
 
 Und, Quentin, das glaube ich auch.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![5/5](https://eay.cc/uploads/pages/emdb/s_5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=10\]
 
 [^1]: Ich wäre wegen der Uraufführung im Mai ja fast nach Cannes gereist...
 [^2]: Aber keine Angst, die Academy rockt der eher früher als später auch noch...

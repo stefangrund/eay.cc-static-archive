@@ -1,5 +1,5 @@
 ---
-title: "\"Sag's mit einem Lächeln\" sammelt Zitate deutscher PolitikerInnen zum Thema Gleichstellung homosexueller Lebensgemeinschaften"
+title: "„Sag's mit einem Lächeln“ sammelt Zitate deutscher PolitikerInnen zum Thema Gleichstellung homosexueller Lebensgemeinschaften"
 date: "2013-03-26"
 published_at: "2013-03-26T00:11:57Z"
 id: "1080"

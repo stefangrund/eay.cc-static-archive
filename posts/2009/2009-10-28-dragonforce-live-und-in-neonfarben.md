@@ -20,6 +20,6 @@ short_url: "https://eay.li/on"
 
 Zwar geht die Deutschlandtour am Freitag in Leipzig in die letzte Runde, aber sofern ihr mal die Chance habt, [Herman Li](http://de.wikipedia.org/wiki/Herman_Li) & Co. live und am besten so nah zu erleben, dass ihr deren Spiel tatsächlich beobachten könnt, macht's auf alle Fälle. Lohnt sich und ich werd's auch wieder tun.
 
-[Embedded content](http://www.youtube.com/v/kaSYvvfzYaE&hl=de&fs=1&)
+\[youtube id="kaSYvvfzYaE"\]
 
 ([cc-lizenziertes Foto](http://www.flickr.com/photos/markcoatsworth/3718850122/) von [markcoatsworth](http://www.flickr.com/photos/markcoatsworth/), aufgenommen beim New England Metal & Hardcore Fest im Apirl 2006)

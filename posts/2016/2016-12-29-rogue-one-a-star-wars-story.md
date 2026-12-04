@@ -25,4 +25,4 @@ Den unausweichlichen Vergleich zu Episode VII gewinnt »Rogue One« bei mir übr
 
 Und dann diese eine Szene am Schluss – so gut! 😏
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) – Rating:** ![„3/5“](https://eay.cc/uploads/pages/emdb/s_4.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **– Rating:** \[rating value=8\]

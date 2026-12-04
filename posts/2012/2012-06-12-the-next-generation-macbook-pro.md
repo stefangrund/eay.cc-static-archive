@@ -24,7 +24,7 @@ Und siehe da, es gibt einige kleinere Makel: So ist der Arbeitsspeicher z.B. üb
 
 Aber wenn man schon 1.979 Euro bezahlt, ist das neue, jeden Technerd betörende [Retina MacBook Pro](http://www.apple.com/de/macbook-pro/) auch nicht mehr weit, wie ich gestern schon anmerkte:
 
-> Das neue, alte MacBook Pro kostet so wie ich es haben will 1.979â¬. Das Next Generation MacBook Pro 2.279â¬. Hm...
+> Das neue, alte MacBook Pro kostet so wie ich es haben will 1.979€. Das Next Generation MacBook Pro 2.279€. Hm...
 >
 > — Stefan Grund (@Eay) [June 11, 2012](https://twitter.com/Eay/status/212287580719415297)
 
@@ -32,7 +32,7 @@ Und das 2.279 Euro schon ein Haufen Geld sind, kann man einfach nicht abstreiten
 
 Hinzu kommt, dass ich eigentlich niemand bin, der direkt am Gerät arbeitet. Mein Macbook ist an einem 24"-Monitor angeschlossen und wird eigentlich nur außer Haus direkt betrieben. Mich jetzt also vor ein fantastisch aussehendes 15"-Gerät zu setzen, wäre wohl eine schwierige Umgewöhnung. Ob das ganze aktuell überhaupt sooo ansehnlich ist, darf sowieso bezweifelt werden. Jeder der ein iPhone 4 oder iPad 3 sein Eigen nannte, bevor eine Vielzahl der Apps an die neue Auflösung angepasst wurde, weiß wovon ich rede. Von daher bringt [Christian](http://www.coldheat.de/2012/06/sky-high-resolution) es auf den Punkt:
 
-> So ist dieÂ­ses neue MacÂ­Book mehr Blick in die Zukunft, als in die GegenÂ­wart, denn die VorÂ­züge eines solÂ­chen DisÂ­play, sind heute noch nicht wirkÂ­lich zu genieÂ­ßen. Für einen solÂ­chen KaufÂ­preis jedoch, hätte ich gern weniÂ­ger NachÂ­teile.
+> So ist die­ses neue Mac­Book mehr Blick in die Zukunft, als in die Gegen­wart, denn die Vor­züge eines sol­chen Dis­play, sind heute noch nicht wirk­lich zu genie­ßen. Für einen sol­chen Kauf­preis jedoch, hätte ich gern weni­ger Nach­teile.
 
 Mit der Zeit dürften diese Nachteile jedoch, ebenso wie der Preis abnehmen. Und früher oder später wird wahrscheinlich die komplett Mac-Produktpalette retinaisiert™, wovon auch [John Gruber](http://daringfireball.net/2012/06/three_takeaways_wwdc) ausgeht:
 
@@ -40,7 +40,7 @@ Mit der Zeit dürften diese Nachteile jedoch, ebenso wie der Preis abnehmen. Und
 
 In diesem Sinne: Ich warte. Nächste Woche läuft mein Apple Care Protection Plan aus und so Steve will, hält mein MacBook noch ein Jährchen, um dann gegen ein Gerät der dann wieder aktualisierten Pro-Baureihe ausgetauscht werden zu können. Bis dahin behelfe ich mir selbst (bei der 2009er-Baureihe geht das nämlich noch):
 
-> Oder ich entscheide mich dafür mein jetziges MBP noch ein Weilchen zu behalten und den RAM zu verdoppeln. Kostenpunkt: 60â¬. Hm...
+> Oder ich entscheide mich dafür mein jetziges MBP noch ein Weilchen zu behalten und den RAM zu verdoppeln. Kostenpunkt: 60€. Hm...
 >
 > — Stefan Grund (@Eay) [June 11, 2012](https://twitter.com/Eay/status/212288090587414532)
 

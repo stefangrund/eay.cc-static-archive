@@ -23,4 +23,4 @@ Rooster (Pacino) und Turk (De Niro) sind zwei Cops, die im Normalfall zwar kurz 
 
 Natürlich kommt alles anders und endet mit einem nicht allzu spektakulären, aber durchaus netten Twist. In der Zwischenzeit ist der Film leicht verwirrend, etwas zu dialoglastig und beschäftigt sich zur sehr mit belanglosen Kleinigkeiten. Dennoch: es ist eine Freude Pacino und De Niro beim Spielen zuzusehen, wenngleich sie die Cop-Rolle fast schon zu routiniert abarbeiten. Unterm Strich also nicht der großartige Film, der sich mit dem Gespann hätte realisieren lassen, aber immer noch solide, gute Unterhaltung.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![3/5](https://eay.cc/uploads/pages/emdb/s_3.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=6\]

@@ -21,4 +21,4 @@ tags:
 short_url: "https://eay.li/5k"
 ---
 
-![](https://eay.cc/uploads/2007/macclane.jpg "Basiert auf einem Bild, das Â© Eigentum des Studios/Vertriebes ist.")
+![](https://eay.cc/uploads/2007/macclane.jpg "Basiert auf einem Bild, das © Eigentum des Studios/Vertriebes ist.")

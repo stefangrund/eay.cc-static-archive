@@ -15,4 +15,4 @@ tags:
 short_url: "https://eay.li/2fl"
 ---
 
-"Herrn Stefan Grund wurde von der Philosophischen Fakultät der Universität zu Köln der akademische Grad Bachelor of Arts verliehen."
+„Herrn Stefan Grund wurde von der Philosophischen Fakultät der Universität zu Köln der akademische Grad Bachelor of Arts verliehen.“

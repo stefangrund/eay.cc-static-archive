@@ -1,5 +1,5 @@
 ---
-title: "Unaired Test Pilot von âThe Big Bang Theoryâ"
+title: "Unaired Test Pilot von „The Big Bang Theory“"
 date: "2012-11-25"
 published_at: "2012-11-25T15:08:35Z"
 id: "612"

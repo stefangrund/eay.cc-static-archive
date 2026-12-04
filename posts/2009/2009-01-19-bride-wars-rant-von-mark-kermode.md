@@ -17,8 +17,6 @@ short_url: "https://eay.li/wc"
 
 Jedenfalls hat dieser Mark Kermode dieser Tage den Film [Bride Wars](http://www.imdb.com/title/tt0901476/) rezensioniert und kurzerhand verkündet, dass er seinen Job kündigen wird, wenn Bride Wars _nicht_ in seiner 'Worst Movies of 2009'-Liste auftaucht, sprich: es 2009 zehn Filme gibt, die noch schlechter als Bride Wars sind. Im folgenden könnt ihr euch den Gefühlsausbruch selbst ansehen:
 
-[Embedded content](http://www.youtube.com/v/ao5fW6VUYxo&hl=de&fs=1)
-
- ([YouTube Direktrant](http://de.youtube.com/watch?v=ao5fW6VUY))
+\[youtube id="ao5fW6VUYxo"\]
 
 Hoffen wir also das beste für 2009 - und für Kermode, dass es Til Schweigers furchtbare [anderthalb Ritter](https://eay.cc/2008/1-12-ritter-zuviel/) nicht auf die Insel schaffen. ([via](http://twitter.com/peternoster/statuses/1128290665))

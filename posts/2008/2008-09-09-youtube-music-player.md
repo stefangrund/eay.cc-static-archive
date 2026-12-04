@@ -23,9 +23,9 @@ Wie ihr hier [ab](https://eay.cc/2008/eine-kleine-geschichte-an-der-sich-andere-
 
 Trotzdem möchte man manchmal auch ein aktuelles bzw. ein nicht frei erhältliches Stück miteinbringen. Wenn ich z.B. einen Eintrag über ein brennendes Hamburg schreibe, was wäre geschmackloser und würde sich wohl mehr anbieten als diesen mit [Hamburg brennt](http://www.youtube.com/watch?v=gl6yeBxm6P8) von 1000 Robota zu untermalen?
 
-Nun kann man immer noch auf YouTube zurückgreifen, das Sammelsurium an offiziellen und inoffiziellen Musikvideos, und von der GEMA abgesichert. Doch möchte ich hier nicht immer immer uninteressante Videos reinpacken, nur weil der Song ganz nett ist. Es bräuchte daher einen YouTube-Player, der nur Musik abspielt - et voilÃ , [hier](http://eleph.antville.org/stories/1833232/) ist er:
+Nun kann man immer noch auf YouTube zurückgreifen, das Sammelsurium an offiziellen und inoffiziellen Musikvideos, und von der GEMA abgesichert. Doch möchte ich hier nicht immer immer uninteressante Videos reinpacken, nur weil der Song ganz nett ist. Es bräuchte daher einen YouTube-Player, der nur Musik abspielt - et voilà, [hier](http://eleph.antville.org/stories/1833232/) ist er:
 
-[Embedded content](http://www.youtube.com/v/gl6yeBxm6P8&hl=de&fs=1)
+\[youtube id="gl6yeBxm6P8"\]
 
 **So funktioniert's:** Einfach im Embed-Code aus dem gewünschten YouTube-Video die Höhe zwei Mal auf 25 umändern, damit der Code folgendermaßen aussieht:
 

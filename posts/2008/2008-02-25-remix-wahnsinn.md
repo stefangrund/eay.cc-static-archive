@@ -20,6 +20,4 @@ Das Internet ist schon eine verrückte Erfindung. Da gibt's zum Beispiel eine ja
 
 Nach dem Klick also ein Video, das uns zeigt, welch wichtige Funktion das Internet inne hat - oder was nach ner Überdosis Hamburgern mit einem passieren kann:
 
-[Embedded content](http://www.youtube.com/v/Q16KpquGsIc&rel=1)
-
- ([YouTube Direktronald](http://www.youtube.com/watch?v=Q16KpquGsIc))
+\[youtube id="Q16KpquGsIc"\]

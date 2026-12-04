@@ -29,13 +29,13 @@ Bevor ich zum großen Oscar- und Blockbuster-Kino (und schließlich meiner Oscar
 
 ![](https://eay.cc/uploads/2011/unstoppable.jpg)Eigentlich klingt »[Unstoppable - Außer Kontrolle](http://www.imdb.com/title/tt0477080/)« wie der lächerlichste Actionfilm aller Zeiten: Ein mit gefährlichen Chemikalien befüllter, unbemannter Güterzug macht sich selbstständig und rast übers amerikanische Schienennetz. Niemand kann ihn stoppen. Doch Gott sie dank gibt es da diesen alten, abgebrühten von Denzel Washington gespielten Lokführer und seinen jungen, tollkühnen, von Chris Pine gespielten Kollegen, die auf einem ebenso schwerfälligen Güterzug die Jagd auf die "tickende Zeitbombe" aufnehmen. Oh my, was habe ich Tränen beim Trailer gelacht! Nur um dann eines besseren belehrt zu werden: Altmeister [Tony Scott](http://www.imdb.com/name/nm0001716/) beweist, dass er selbst aus dem zähsten Stoff eine action- und vor allem spannungsgeladene Achterbahnfahrt machen kann. Dass sich dabei dann auch ein paar Polizeiautos überschlagen, ist Ehrensache und wirkt tatsächlich weit weniger trashig als man sich das bei einem Actionfilm, dessen Grundkonstellation bereits durch die Erfindung der Schranke einiges an Potential einbüßt, vorstellt. Kurzum: Nichts weltbewegendes, dafür aber sehr, sehr grundsolide Actionkost.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![3/5](https://eay.cc/uploads/pages/emdb/s_3.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=6\]
 
 ### Fair Game
 
 ![](https://eay.cc/uploads/2011/fairgame.jpg)Trotz geschickt gestreuter Fehlinformationen seitens der Werbung darf man sich nicht darüber hinweg täuschen lassen: »[Fair Game](http://www.imdb.com/title/tt0977855/)«, "der neue Thriller von Die Bourne Identität-Regisseur Doug Liman", ist eins dieser zutiefst US-amerikanischen Politdramen, für die sich hier hierzulande höchstens ein paar Politikstudenten und Verschwörungstheoretiker interessieren. Denn erzählt wird nicht weniger als eine tatsächliche so stattgefundene Verschwörung bei der CIA, in der plötzlich das Privatleben einer in Ungnade gefallenen Agentin öffentlich durchleuchtet wird. Perfekter Stoff für Hollywood also. Doch leider kommt »Fair Game«, obwohl handwerklich mehr als solide gemacht, einfach nicht richtig in Fahrt. Die absolut gähnende Langeweile bleibt uns zwar erspart, aber andere, ebenso actionlose Politdramen bieten da einfach mehr an Spannung und Mitgefühl.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![1,0/5](https://eay.cc/uploads/pages/emdb/s_1.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=2\]
 
 ### Die Chroniken von Narnia - Die Reise auf der Morgenröte
 
@@ -43,10 +43,10 @@ Bevor ich zum großen Oscar- und Blockbuster-Kino (und schließlich meiner Oscar
 
 In »Die Reise auf der Morgenröte« wird dieses Improvisationserzählen zwar bis zur fast schon unterhaltsamen Absurdität perfektioniert, dass das aber irgendjemand ohne filmisch-masochistische Ader wirklich gut findet, wage ich jedoch stark zu bezweifeln. (Doch, oh je, man hört bereits von einem vierten Film mit diesem Jar Jar Binks-Verschnitt als Titelhelden...)
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![1,5/5](https://eay.cc/uploads/pages/emdb/s_1-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=3\]
 
 ### Meine Frau, unsere Kinder und ich
 
 ![](https://eay.cc/uploads/2011/littlefockers.jpg)»[Meine Frau, unsere Kinder und ich](http://www.imdb.com/title/tt0970866/)« \[hier Kommentar über die wahnwitzige deutsche Betitelung einsetzen\] ist der dritte Teil der Focker-Trilogie und wie bei den Vorgängern liegt das Thema auch hier auf dem schwierigen Verhältnis zwischen Greg Focker (Ben Stiller) und seinem Schwiegervater Jack Byrnes (Robert De Niro). Und wie schon bei seinen Vorgängern ist die Story mehr als belanglos und austauschbar. So habe ich beispielsweise alle drei gesehen, deren Handlung jedoch wiederzugeben, geschweige denn einem Film zuzuordnen, bin ich nicht im Stande. Doch das muss nichts schlechtes sein, denn Greg und Jack sind und waren seit eh und je die tragenden Elemente des Focker-Universums. Steck die beiden in ein Bällebad und der gemeine Zuschauer hat Spaß. Ich bin da keine Ausnahme. Und wenn's ewig so weiter geht, weil die Herren Stiller und De Niro das Geld brauchen, soll es wohl einfach so sein. Ich wehre mich nicht.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![2,5/5](https://eay.cc/uploads/pages/emdb/s_2-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=5\]

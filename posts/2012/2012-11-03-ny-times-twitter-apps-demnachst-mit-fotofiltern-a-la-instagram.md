@@ -1,5 +1,5 @@
 ---
-title: "NY Times: Twitter-Apps demnächst mit Fotofiltern Ã  la Instagram"
+title: "NY Times: Twitter-Apps demnächst mit Fotofiltern à la Instagram"
 date: "2012-11-03"
 published_at: "2012-11-03T01:41:11Z"
 id: "22772"

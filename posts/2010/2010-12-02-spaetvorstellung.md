@@ -24,7 +24,7 @@ short_url: "https://eay.li/12v"
 
 ### Prolog
 
-Die Idee zu folgendem Plugin hatte ich Anfang des Jahres als ich auf der Arbeit auf den [Amy&Pinks](http://www.amypink.com/de/) und [electrus](http://www.electru.de/) dieser Welt herumsurfte (beides - einmal mehr, einmal weniger - Vertreter der eher nsfw'en Bloggerszunft). Manche der dort veröffentlichten Beiträge waren im wahrsten Sinne des Wortes unter der Gürtellinie und das ganze Blog somit am Büro-PC zur No-Go-Area verdammt. Schade: wegen ein paar Brüsten muss auf die Geschlechtsteil-freien, Pulitzer-Preis verdächten Artikel verzichtet werden. So will es der Arbeitgeber. Kann man nichts machen.
+Die Idee zu folgendem Plugin hatte ich Anfang des Jahres als ich auf der Arbeit auf den [Amy&Pinks](http://www.amypink.com/de/) und electrus [^1] dieser Welt herumsurfte (beides - einmal mehr, einmal weniger - Vertreter der eher nsfw'en Bloggerszunft). Manche der dort veröffentlichten Beiträge waren im wahrsten Sinne des Wortes unter der Gürtellinie und das ganze Blog somit am Büro-PC zur No-Go-Area verdammt. Schade: wegen ein paar Brüsten muss auf die Geschlechtsteil-freien, Pulitzer-Preis verdächten Artikel verzichtet werden. So will es der Arbeitgeber. Kann man nichts machen.
 
 Kann man doch, dachte ich mir. Wenn ich hier anstößige Inhalte posten würde, würde ich meine arbeitende Leserschaft gerne vor der Bredouille, im Büro beim Surfen auf "diesem Schmuddelblog" erwischt zu werden, schützen. Warum also die entsprechenden Beiträge nicht erst zum Feierabend anzeigen? Effektiv und (wenn man's nicht übertreibt) ein lustiger Gag. Ich schrieb ein paar Zeilen Code, die genau das taten ... und hab nie wieder dran gedacht. Bis dieser Tage [das Ungetüm von JMStV mit seinen Folgen](http://t3n.de/news/neuer-jmstv-286977/) die Runde machte. Plötzlich waren Blog-Sendezeiten kein Gag mehr, sondern bittere Realität...
 
@@ -73,3 +73,5 @@ Um die Standardeinstellungen wiederherzustellen, musst du das Plugin lediglich e
 ### Feedback
 
 Ich freue mich über Fragen, Lob, Kritik, Verbesserungsvorschläge und entdeckte Bugs (okay, über die weniger) in den Kommentaren oder per Mail an ![](https://eay.cc/uploads/pages/about/rh45zhyr.gif).
+
+[^1]: **Update, 27.11.2026:** Beim Durchchecken des Archives ist mir aufgefallen, dass hinter dem electru-Link nun ein Blog liegt, das Casino-Websites promotet und nichts mit damaligen zu tun hat, weshalb ich den Link entfernt habe.

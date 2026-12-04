@@ -19,4 +19,4 @@ short_url: "https://eay.li/1wi"
 
 [Link →](http://www.mindsdelight.de/2012/07/ralf-richter-als-ralf-richter-gegen-zombies-in-richter-der-film/)
 
-Siehtâ¦ ähm, interessant aus.
+Sieht… ähm, interessant aus.

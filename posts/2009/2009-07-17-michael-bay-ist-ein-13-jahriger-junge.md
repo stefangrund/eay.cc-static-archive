@@ -26,7 +26,7 @@ Das klingt zwar etwas wirr, steht dem Rest des Films damit aber in nichts nach. 
 
 Aber: Roboter und Effekte sehen fantastisch und nochmal um einiges besser als [im ersten Transformers](https://eay.cc/2007/optimus-prime-vs-megatron/) aus, der Dampfhammerhumor zündet dann und wann tatsächlich [^3] und sogar Sektor-7-Witzfigur John Turturro hat seine guten Momente, so dass ich mich im Endeffekt - trotz obiger Kritikpunkte und einiger Längen - gut unterhalten fühlte. Und genau das soll hier ja auch der Standard zur Punktevergabe sein, weshalb ich den Film wohl besser bewerte als viele meiner professionellen und semi-professionellen Kritikerkollegen. (Aber mir doch egal...)
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![3/5](https://eay.cc/uploads/pages/emdb/s_3.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=6\]
 
 [^1]: Aber erinnern wir uns an unsere eigene Jugend zurück: das ist doch ganz normal...
 [^2]: Dass die Handlung so überaus zäh und unlogisch ist, verwundert vor allem wenn man bedenkt, dass hier mit Orci und Kurtzman die selben Autoren am Werk waren, die uns mit dem [neuen Star Trek](https://eay.cc/2009/star-trek-2-punkt-0/) den besten Blockbuster der letzten Monate bescherten.

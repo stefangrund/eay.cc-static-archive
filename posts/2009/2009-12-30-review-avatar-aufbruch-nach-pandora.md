@@ -25,4 +25,4 @@ Denn Pandora sieht (in 3D) fantastisch - und ich meine hier wirklich sowas von a
 
 Und obwohl die Story nicht allzu viel neues bietet, die Dialoge mitunter etwas zu gewollt sind und hier und da Logiklöcher auftreten, wird auch euer Kopf viel Freude _auf_ Pandora haben, denn selten hat man einen so fesselnden, perfekt (wenn auch sehr klassisch) gemachten und absolut epischen Film gesehen wie eben Camerons Avatar. Vielerorts darf man deswegen vom "Star Wars unserer Generationen" lesen, aber ob ich wirklich soweit gehen würde, weiß ich noch nicht. Das wird erst mein zweiter Kinobesuch zeigen und ob ich danach erneut so begeistert bin. Bis dahin ist es nur der beste Science-Fiction-Film des Jahres und [ein bis zwei Sequel](http://www.slashfilm.com/2009/12/28/avatar-2-may-go-off-pandora-and-other-sequel-tidbits/) würde ich herzlich willkommen heißen.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![5/5](https://eay.cc/uploads/pages/emdb/s_5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=10\]

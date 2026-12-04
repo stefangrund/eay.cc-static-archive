@@ -20,4 +20,4 @@ In vielen Großstädten ist Wohnraum begehrt und teuer und Wohnungen entsprechen
 
 \[vimeo id="55389782"\]
 
-Natürlich nicht alles ideal, aber nach all diesen kleinen Microwohnungen, die uns alle paar Jahre aus Tokio gezeigt werden, ist das doch mal eine ernst zu nehmende Alternative. Den ausziehbaren [Esszimmertisch von Resource Furniture](http://www.resourcefurniture.com/space-savers/space-saving-tables/goliath) würde ich bspw. sofort hier bei uns aufstellen - wenn der happige Hipster-Preis (âstarting price of $3950â) nicht wäre.
+Natürlich nicht alles ideal, aber nach all diesen kleinen Microwohnungen, die uns alle paar Jahre aus Tokio gezeigt werden, ist das doch mal eine ernst zu nehmende Alternative. Den ausziehbaren [Esszimmertisch von Resource Furniture](http://www.resourcefurniture.com/space-savers/space-saving-tables/goliath) würde ich bspw. sofort hier bei uns aufstellen - wenn der happige Hipster-Preis („starting price of $3950“) nicht wäre.

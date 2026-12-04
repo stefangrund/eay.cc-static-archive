@@ -14,6 +14,7 @@ tags:
   - "buchverfilmung"
   - "science fiction"
   - "serien"
+  - "silo"
 short_url: "https://eay.li/3oo"
 content_copy:
   - "https://eay.social/@eay/111365991466861252"

@@ -24,6 +24,6 @@ Meines Erachtens wirkt das ganze ziemlich konstruiert. Wobei Konstruiertheit nat
 
 Nun soll aber nicht die Werbung über die Qualität eines Films entscheiden, sondern die Academy. Aber bekanntlich sind deren Wege unergründlich. So auch hier. Zwar ist Slumdog Millionär keinesfalls ein schlechter Film, aber höchstens Durchschnitt und allenfalls so originell, wie es die wöchentliche Folge "Wer wird Millionär?" nach einem Jahrzehnt Laufzeit sein kann - formell und narrativ. Nein, mir wären das keine acht Oscars wert gewesen [^1]. Aber ich bin ja auch nicht die Academy. Noch nicht.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![2,5/5](https://eay.cc/uploads/pages/emdb/s_2-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=5\]
 
 [^1]: Der Frage, ob und welche Aussagekraft die Oscars über die Qualität eines Films haben, soll sich in diesem Blog - verzeiht! - ein anderes mal gestellt werden.

@@ -16,4 +16,4 @@ tags:
 short_url: "https://eay.li/qq"
 ---
 
-![](https://eay.cc/uploads/2008/mickygeb.jpg "Â© Eigentum des Studios/Vertriebes") Und warum ist mir vorher noch nie aufgefallen, dass [du](http://spaetz.eayz.net/) und [Micky Maus](http://www.netzeitung.de/kultur/1215130.html) am selben Geburtstag haben? Kann das Zufall sein? Ist das ein Zeichen? :kuss:
+![](https://eay.cc/uploads/2008/mickygeb.jpg "© Eigentum des Studios/Vertriebes") Und warum ist mir vorher noch nie aufgefallen, dass [du](http://spaetz.eayz.net/) und [Micky Maus](http://www.netzeitung.de/kultur/1215130.html) am selben Geburtstag haben? Kann das Zufall sein? Ist das ein Zeichen? :kuss:

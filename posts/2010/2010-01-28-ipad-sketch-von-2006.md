@@ -21,6 +21,4 @@ short_url: "https://eay.li/b8"
 
 Soviel zum diesem unsäglichen Namen...
 
-[Embedded content](http://www.youtube.com/v/lsjU0K8QPhs)
-
- ([YouTube DirektiPad](http://www.youtube.com/watch?v=lsjU0K8QPhs), via [Albotas](http://albotas.com/2010/01/ipad-commercial-from-2007/))
+\[youtube id="lsjU0K8QPhs"\] (via [Albotas](http://albotas.com/2010/01/ipad-commercial-from-2007/))

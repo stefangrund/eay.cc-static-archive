@@ -25,4 +25,4 @@ Zuerst einmal: dem Liebesfilm und dem Fantasy-Gerne kann ich gemeinhin nicht all
 
 Natürlich schießt man auch hier und da über's Ziel hinaus, so dass einige Szenen auf den _nicht ganz so_ involvierten Zuschauer ungewollt komisch wirken. Neben einigen (Traum-?)Sequenzen seien hier vor allem die wirklich grottigen Special-Effects erwähnt, die [ILM](http://en.wikipedia.org/wiki/Industrial_Light_and_Magic)s Anspruch Klassenbester zu sein [einmal mehr](https://eay.cc/2008/indy-und-et/) deutlichst untergraben. Zumeist hat man stilistisch aber Feingefühl bewiesen. Und so bleibt zusammenfassend zu sagen: Für Freunde der Genres bzw. des Genre-Mix ein Muss. Für alle anderen gutes Mittelmaß, sofern man sich auf den Film einlässt. Wer hingegen starke Zweifel hegt, sollte es lieber dabei belassen.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![3/5](https://eay.cc/uploads/pages/emdb/s_3.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=6\]

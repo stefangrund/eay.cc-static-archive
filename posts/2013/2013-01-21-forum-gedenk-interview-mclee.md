@@ -16,7 +16,7 @@ tags:
 short_url: "https://eay.li/1rz"
 ---
 
-Vor ziemlich genau fünf Jahren wurde das eayz.net Forum geschlossen, das bis dahin einer kleinen, aber außerordentlich feinen Community ein digitales Dach über dem Kopf bot. [Im Gedenken ans Forum](https://eay.cc/2013/remembering-das-forum/) habe ich mich gefragt, was die Leute, die hier damals zum Mobiliar gehörten, heute eigentlich so machen. Ein paar Emails später hatte ich dankenswerterweise einige interessante Antworten zusammen. [Unter anderem](https://eay.cc/tag/forum-gedenk-interview/) von Peer a.k.a. McLee, Partner in Crime in Sachen [Sweded Star Wars](https://eay.cc/2012/unsere-empire-uncut-szene/) und stets unterlegenen FIFA-Kontrahenten. SeÃ±or Lee hat die Fragen außerdem gleich zwei Mal beantwortet: Ein Mal aus seiner Sicht, ein Mal [aus Eugenes Sicht](https://eay.cc/2013/forum-gedenk-interview-fake-eugene/).
+Vor ziemlich genau fünf Jahren wurde das eayz.net Forum geschlossen, das bis dahin einer kleinen, aber außerordentlich feinen Community ein digitales Dach über dem Kopf bot. [Im Gedenken ans Forum](https://eay.cc/2013/remembering-das-forum/) habe ich mich gefragt, was die Leute, die hier damals zum Mobiliar gehörten, heute eigentlich so machen. Ein paar Emails später hatte ich dankenswerterweise einige interessante Antworten zusammen. [Unter anderem](https://eay.cc/tag/forum-gedenk-interview/) von Peer a.k.a. McLee, Partner in Crime in Sachen [Sweded Star Wars](https://eay.cc/2012/unsere-empire-uncut-szene/) und stets unterlegenen FIFA-Kontrahenten. Señor Lee hat die Fragen außerdem gleich zwei Mal beantwortet: Ein Mal aus seiner Sicht, ein Mal [aus Eugenes Sicht](https://eay.cc/2013/forum-gedenk-interview-fake-eugene/).
 
 ![](https://eay.cc/uploads/2013/forum_interview_mclee.jpg)
 

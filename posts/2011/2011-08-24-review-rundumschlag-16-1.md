@@ -30,7 +30,7 @@ Man kann also sagen, ich habe mich auf das Finale gefreut. Schließlich habe ich
 
 Okay, das ist vielleicht was hart, aber dafür ist der Rest ganz nett anzusehen. Denn abgesehen vom schwachen Ende ist der Film ein durchaus gelungener Abschied von einem (auch von mir) liebgewonnen Franchise. Und das Ende nach dem Ende fand ich auch irgendwie gut.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![3/5](https://eay.cc/uploads/pages/emdb/s_3.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=6\]
 
 ### Green Lantern
 
@@ -44,7 +44,7 @@ Dennoch: Insgesamt war das zu wenig. »Green Lantern« sollte DCs »[Iron Man](h
 
 Ein bisschen mehr »Batman Begins«, sprich: von allem ein bisschen weniger, hätte dem ganzen mehr als gut getan.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![1,5/5](https://eay.cc/uploads/pages/emdb/s_1-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=3\]
 
 [^1]: Viel wichtiger aber folgende Frage: Was mache ich mit all den Filmen von Januar bis Juni, die ich nicht rezensiert habe? Wäret ihr mit einem ultimativen Review-Rundumschlag der ersten Jahreshälfte einverstanden, in dem ich all die Filme mit nur einem Satz abhandele? Oder ist's euch schlichtweg egal? (Geheimtipp: mir nicht.)
 [^2]: Die Heldenreise bleibt halt die Heldenreise bleibt halt die Heldenreise.

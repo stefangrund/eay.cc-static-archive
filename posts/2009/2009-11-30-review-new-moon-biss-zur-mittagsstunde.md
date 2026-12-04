@@ -27,4 +27,4 @@ Worauf ich hinaus will: In New Moon passiert nichts, haargenau gar nichts, was a
 
 Vielleicht sind das aber auch alles Fehler der Buchvorlage. Das kann ich nicht beurteilen. Von daher noch was filmspezifisches: die CGI-Werwölfe waren mitunter das schlechteste, was ich in den letzten Jahren auf diesem Gebiet gesehen habe. Zudem fand ich, dass Regisseurin Catherine Hardwicke jeder einzelnen Minute des ersten Teils mehr Flair, Tiefe und Ernsthaftigkeit einverleiben konnte, als es Chris Weitz in überhaupt irgendeiner Minute in Teil 2 gelingt. Schade. Aber ich setze noch auf [Eclipse](http://www.imdb.com/title/tt1325004/) und [Breaking Dawn](http://www.imdb.com/title/tt1324999/). (Tu ich wirklich.)
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![1,5/5](https://eay.cc/uploads/pages/emdb/s_1-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=3\]

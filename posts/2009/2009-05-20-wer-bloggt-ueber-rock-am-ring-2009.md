@@ -20,7 +20,7 @@ short_url: "https://eay.li/9u"
 
 Also: Jeder der in seinem Blog einen RaR-Bericht abliefern wird oder live vom Nürburgring twittert und **hier einen Kommentar mit Link auf sein Blog oder seinen Twitter-Stream hinterlässt, wird der folgenden Liste hinzugefügt**. Und sobald eure Berichte online sind, werden diese natürlich auch verlinkt.
 
-Und hier ist sie nun, die noch überaus ausbaufähige Liste der âRock am Ring 2009´-Blogger, Bloggerinnen, Twitterinos und Twitterettes:
+Und hier ist sie nun, die noch überaus ausbaufähige Liste der ‘Rock am Ring 2009´-Blogger, Bloggerinnen, Twitterinos und Twitterettes:
 
 **Blogger:** 1. [eayz.net](http://eay.cc/): [Bericht](https://eay.cc/2009/rock-am-ring-2009/) 2. [Coke Soundwave Discovery Tour 2009](http://blogs.myspace.com/cokemusic) 3. [Chaosmacherin](http://www.chaosmacherin.de.vu/): [Zusammenfassung](http://chaosmacherin-sumi.blogspot.com/2009/06/zusammenfassung-rock-am-ring.html) 4. [Festivalhopper News](http://www.festivalhopper.de/news/): [RaR- & RiP-Rückblick](http://www.festivalhopper.de/news/2009/06/08/so-waren-rock-am-ring-im-park-2009/) 5. [dasistdasen.de](http://www.dasistdasen.de/): [Rückblick und Fotos](http://www.dasistdasen.de/2009/06/18/rock-am-ring-2009-rueckblick-und-fotos/) 6. [BeastyBasti](http://beastybasti.de/): [Vorbericht 1/5](http://beastybasti.de/?p=689), [Rückblick](http://beastybasti.de/?p=844) 7. [ni-c](http://www.ni-c.de/): [Vorbericht](http://www.ni-c.de/2009/05/prepare-for-rock-am-ring-2009/), [Impressions](http://www.ni-c.de/2009/06/rock-am-ring-2009-impressions/) 8. [Adlerweb](http://adlerweb.info/): [Ring-Rückblick](http://www.adlerweb.info/blog/2009/06/12/ring-ruckblick) 9. [Megazord](http://megazord.de/)
 

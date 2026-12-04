@@ -20,4 +20,4 @@ short_url: "https://eay.li/42"
 
 Wie gesagt - und man kann das hier nicht oft genug betonen -, Stiefbrüder ist keine Hochkultur und mit Sicherheit auch nicht die beste Komödie des Jahres. Wer aber auf der Suche nach leichter Kost für einen DVD-Abend mit Currywurst und Bier ist, kann demnächst getrost zu dieser Erwachsenen-Dystopie greifen.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![3/5](https://eay.cc/uploads/pages/emdb/s_3.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=6\]

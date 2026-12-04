@@ -24,4 +24,4 @@ Zur Story: Paul (also Mario) lebt mit seinem Vater Rudi im selben Haus wie sein 
 
 Etwas Gutes zum Film? Die beste Szene hat Sido als Guido, aber auch dies ist kein Grund sich den Film anzusehen. Ganz eventuell als Riesenfan mal auf DVD, aber eher nicht im Kino.
 
- **[![EMDb](https://eay.cc/uploads/pages/emdb/emdb_mini.gif)](http://eay.cc/emdb/) - Rating:** ![0,5/5](https://eay.cc/uploads/pages/emdb/s_0-5.gif)
+ [![EMDb](https://eay.cc/wordpress/wp-content/themes/neill/images/emdb-logo.svg)](http://eay.cc/emdb/) **- Rating:** \[rating value=1\]
